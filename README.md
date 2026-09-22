@@ -137,7 +137,10 @@ Hackerspaces are great places to hack, and in fact, they are so great that they 
 
 ## CoWorking
 
-CoWorking offices are awesome, but typically require a long-term commitment. If you are looking for something more stable for a long-term stay, look at https://www.coworker.com/map
+CoWorking offices are awesome, but typically require a long-term commitment. If you are looking for something more stable for a long-term stay, look at:
+
+- https://www.coworker.com/map — worldwide coverage
+- https://coworkingview.com — Europe and the UAE, listing the operator's published price rather than a quote form
 
 ---------------------------------------------------------------
 ---------------------------------------------------------------
