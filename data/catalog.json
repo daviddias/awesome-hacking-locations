@@ -1108,14 +1108,14 @@
     {
       "country": "Portugal",
       "city": "Lisbon",
-      "name": "Choupana Café",
-      "link": "http://4sq.com/XuO7me",
+      "name": "Choupana Caffé",
+      "link": "https://choupanacaffe.eatbu.com/",
       "wifi": true,
-      "power": null,
-      "notes": "",
-      "address": "Avenida da República, 25 A – Saldanha",
-      "map": "https://goo.gl/maps/WLA3JDrVkY12",
-      "hours": "Sun-Sat 7:00 - 20:00"
+      "power": true,
+      "notes": "Spacious brunch café near Saldanha, popular with people working on laptops. Gets busy at lunch, and some visitors report unreliable wifi.",
+      "address": "Av. da República 25A, 1050-186 Lisboa",
+      "map": "https://www.google.com/maps/search/?api=1&query=Choupana%20Caff%C3%A9%2C%20Av.%20da%20Rep%C3%BAblica%2025A%2C%201050-186%20Lisboa",
+      "hours": "Daily 7:00-20:00"
     },
     {
       "country": "Portugal",
@@ -1216,6 +1216,55 @@
           "alt": ""
         }
       ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Biblioteca de São Lázaro",
+      "link": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-de-sao-lazaro/",
+      "wifi": true,
+      "power": true,
+      "notes": "Lisbon's oldest public library, opened in 1883, with a historic reading room. Free to use. It is small, and visitors mention noise from the kindergarten next door at times.",
+      "address": "Rua do Saco 1, 1150-283 Lisboa",
+      "map": "https://www.google.com/maps/search/?api=1&query=Biblioteca%20de%20S%C3%A3o%20L%C3%A1zaro%2C%20Rua%20do%20Saco%201%2C%201150-283%20Lisboa",
+      "hours": "Mon-Sat 11:00-13:00 and 14:00-19:00. Last Wednesday of the month 14:00-19:00. Closed Sundays and public holidays."
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Biblioteca Palácio Galveias",
+      "link": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-palacio-galveias/",
+      "wifi": true,
+      "power": true,
+      "notes": "Public library in a 17th-century palace at Campo Pequeno, renovated between 2015 and 2017. Free to use, and some reading rooms stay open until midnight.",
+      "address": "Campo Pequeno, 1049-064 Lisboa",
+      "map": "https://www.google.com/maps/search/?api=1&query=Biblioteca%20Pal%C3%A1cio%20Galveias%2C%20Campo%20Pequeno%2C%201049-064%20Lisboa",
+      "hours": "Mon-Sat 10:00-24:00. From 20:00 only the José Saramago room and reading rooms 1-3 are open, without staff service. Last Wednesday of the month opens at 15:00. Closed Sundays and public holidays."
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Biblioteca de Arte Gulbenkian",
+      "link": "https://gulbenkian.pt/biblioteca-arte/en/",
+      "wifi": true,
+      "power": null,
+      "notes": "Art library and archives of the Calouste Gulbenkian Foundation, on the lower floor of the museum building. The reading room is reserved for consulting the library and archive collections.",
+      "address": "Av. de Berna 45A, 1067-001 Lisboa",
+      "map": "https://www.google.com/maps/search/?api=1&query=Biblioteca%20de%20Arte%20Gulbenkian%2C%20Av.%20de%20Berna%2045A%2C%201067-001%20Lisboa",
+      "hours": "Mon-Fri 10:00-19:00. 15 July-15 September 10:00-17:30. Closed weekends and public holidays.",
+      "details": "Requires a free user card, which can be issued on site at the reference desk (10:00-17:30). Entry to the reading room also requires a document request and an available seat."
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Picoas Plaza",
+      "link": null,
+      "wifi": null,
+      "power": null,
+      "notes": "Small shopping and office complex near Picoas metro, with a central square surrounded by cafés and restaurants.",
+      "address": "Rua Tomás Ribeiro 65, 1050-227 Lisboa",
+      "map": "https://www.google.com/maps/search/?api=1&query=Picoas%20Plaza%2C%20Rua%20Tom%C3%A1s%20Ribeiro%2065%2C%201050-227%20Lisboa",
+      "hours": "Mon-Sat 10:00-20:00. Closed Sundays."
     },
     {
       "country": "Portugal",
