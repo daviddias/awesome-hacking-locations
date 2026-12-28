@@ -6,20 +6,64 @@ Q: What makes a hacking spot awesome?
 
 > A place where you would go and take your friends to go hacking with, power and wifi are a plus, having coffee and snacks is a bonus. We are excluding, for now, places that require a subscription or membership of some kind (unless that membership can be done at the moment of the visit and it doesn't require a long-term commitment).
 
-## Template
+## Edit the catalog
 
-```markdown
-#### NAME OF THE AWESOME HACKING SPOT
+All spots live in [`data/catalog.json`](data/catalog.json). The README and the website are both generated from that file, so make your changes there.
 
-> SMALL DESCRIPTION OF THE AWESOME HACKING SPOT AND WHY IT IS SO AWESOME :D
+Add a new object to the `locations` array, or edit an existing one.
 
-Webpage: PLACE WEBPAGE (IF NOT AVAILABLE, USE FOURSQUARE SHORT URL)
-
-Wifi | Power | Climatization  | Address | Open Hours
----- | ----- | -------------- | ------- | ----------
-✔ | ✘ | ❄️/♨️ | [ADDRESS](GOOGLE MAPS SHORT URL) | OPEN HOURS
-
+```json
+{
+  "country": "COUNTRY",
+  "city": "CITY",
+  "name": "NAME OF THE AWESOME HACKING SPOT",
+  "link": "https://example.com",
+  "wifi": true,
+  "power": false,
+  "notes": "SMALL DESCRIPTION OF THE AWESOME HACKING SPOT AND WHY IT IS SO AWESOME :D",
+  "address": "ADDRESS",
+  "map": "https://maps.app.goo.gl/...",
+  "hours": "OPEN HOURS",
+  "climatization": "❄️/♨️"
+}
 ```
+
+### Fields
+
+| Field | Required | Value |
+| --- | --- | --- |
+| `country` | yes | Country name. Reuse the spelling already in the catalog when it exists. |
+| `city` | yes | City name. Reuse the spelling already in the catalog when it exists. |
+| `name` | yes | Name of the spot. |
+| `link` | yes | Webpage URL, or `null` if there is none. |
+| `wifi` | yes | `true`, `false`, `null` (unknown), or a short description such as `"open"`. |
+| `power` | yes | `true`, `false`, `null` (unknown), or a short description such as `"Some"`. |
+| `notes` | yes | A short, personal review of the spot. Markdown links and lists work. |
+| `address` | no | Street address. |
+| `map` | no | Map URL for the address. |
+| `hours` | no | Opening hours. |
+| `climatization` | no | `true`, `false`, `null`, or a description such as `"❄️/♨️"`. |
+| `amenities` | no | Extra features, for example `{ "Coffee": true }`. |
+| `details` | no | Additional tips shown below the spot's information. |
+| `links` | no | Extra links, for example `[{ "label": "Wikipedia", "url": "https://..." }]`. |
+| `images` | no | Images such as speed test results, for example `[{ "url": "https://...", "alt": "Speedtest" }]`. |
+| `branches` | no | Other addresses of the same spot, each with its own `wifi`, `power`, `address`, `map` and `hours`. |
+
+URLs must start with `http://` or `https://`.
+
+New countries and cities are picked up automatically from your location. The `countries` array holds each country's flag, the order of its cities, optional `region` groupings, and `notes` about a country or city. If you add the first spot to a city whose notes say it has no spots, update or remove those notes.
+
+## Regenerate the README
+
+Run this from the repository root with Node.js installed, then commit both files:
+
+```sh
+npm run readme
+```
+
+To preview the website locally, run `npm run site` and open `dist/index.html`.
+
+A check on every pull request confirms that `README.md` matches `data/catalog.json`.
 
 Q: How can you provide a good contribution?
 
@@ -27,4 +71,5 @@ Q: How can you provide a good contribution?
 2. Submit a new location:
    - Detail the spot information. Make it personal, adding a small review of the spot
    - Add information about existing Wi-Fi, climatization
-3. Open a Pull Request
+3. Regenerate the README with `npm run readme`.
+4. Open a Pull Request

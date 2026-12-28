@@ -1,0 +1,1827 @@
+{
+  "title": "Awesome Hacking Locations",
+  "description": "List of Awesome Hacking Locations, organised by Country and City, listing if it features power and wifi. Inspired by the [awesome lists](https://github.com/sindresorhus/awesome) thing.",
+  "repository": "https://github.com/daviddias/awesome-hacking-locations",
+  "website": "https://daviddias.github.io/awesome-hacking-locations/",
+  "contribution": {
+    "intro": "This is a community curated list, please submit your PR with the spots you know and love for hacking!",
+    "criteria": "A place where you would go and take your friends to go hacking with, power and wifi are a plus, having coffee and snacks is a bonus. We are excluding for now places that require a subscription or membership of somekind (unless that membership can be done at the of the visit moment and it doesn't require a long term commitment)."
+  },
+  "sections": [
+    {
+      "title": "Hackerspaces",
+      "content": "Hackerspaces are great places to hack, and in fact, they are so great that they have their own list curated for many years now. If you are looking for a hackerspace, please consult:\n\n- https://wiki.hackerspaces.org/List_of_Hacker_Spaces"
+    },
+    {
+      "title": "CoWorking",
+      "content": "CoWorking offices are awesome, but typically require a long-term commitment. If you are looking for something more stable for a long-term stay, look at https://www.coworker.com/map"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Austria",
+      "flag": "🇦🇹",
+      "cities": [
+        {
+          "name": "Vienna"
+        }
+      ]
+    },
+    {
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "cities": [
+        {
+          "name": "Brussels"
+        }
+      ]
+    },
+    {
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "cities": [
+        {
+          "name": "Rio de Janeiro",
+          "notes": "No spots now. Grama closed"
+        }
+      ]
+    },
+    {
+      "name": "Bulgaria",
+      "flag": "🇧🇬",
+      "cities": [
+        {
+          "name": "Sofia"
+        }
+      ]
+    },
+    {
+      "name": "Cameroon",
+      "flag": "🇨🇲",
+      "cities": [
+        {
+          "name": "Buea"
+        }
+      ]
+    },
+    {
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "cities": [
+        {
+          "name": "Hamilton"
+        },
+        {
+          "name": "Montréal"
+        }
+      ]
+    },
+    {
+      "name": "Denmark",
+      "flag": "🇩🇰",
+      "cities": [
+        {
+          "name": "Copenhagen"
+        }
+      ]
+    },
+    {
+      "name": "Estonia",
+      "flag": "🇪🇪",
+      "cities": [
+        {
+          "name": "Tallinn"
+        }
+      ]
+    },
+    {
+      "name": "France",
+      "flag": "🇫🇷",
+      "cities": [
+        {
+          "name": "Lille"
+        },
+        {
+          "name": "Nice"
+        },
+        {
+          "name": "Paris"
+        }
+      ]
+    },
+    {
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "cities": [
+        {
+          "name": "Berlin"
+        },
+        {
+          "name": "Dresden"
+        },
+        {
+          "name": "Hamburg"
+        },
+        {
+          "name": "Jena"
+        },
+        {
+          "name": "Munich"
+        }
+      ]
+    },
+    {
+      "name": "Hong Kong",
+      "flag": "🇭🇰",
+      "cities": [],
+      "notes": "Missing Hacking Locations after the closure of Pink Coffee"
+    },
+    {
+      "name": "India",
+      "flag": "🇮🇳",
+      "cities": [
+        {
+          "name": "Hyderabad",
+          "notes": "Missing Hacking Locations after the closure of  Whiteboard Cafe"
+        }
+      ]
+    },
+    {
+      "name": "Italy",
+      "flag": "🇮🇹",
+      "cities": [
+        {
+          "name": "Rome"
+        }
+      ]
+    },
+    {
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "cities": [
+        {
+          "name": "Nagoya"
+        },
+        {
+          "name": "Tokyo"
+        },
+        {
+          "name": "Kyoto",
+          "notes": "Missing hacking locations after the closure of Mos coffee"
+        }
+      ]
+    },
+    {
+      "name": "Lithuania",
+      "flag": "🇱🇹",
+      "cities": [
+        {
+          "name": "Vilnius",
+          "notes": "There are plenty of \"Caffeine\" branded cafes around that have pretty good wifi and service. English speakers are hit and miss, be prepared for a lot of random pointing and confusion. If you're paying with a credit card, expect people freaking out about what to do with a receipt that requires signing (no POS systems here support PINs)."
+        }
+      ]
+    },
+    {
+      "name": "Netherlands",
+      "flag": "🇳🇱",
+      "cities": [
+        {
+          "name": "Amsterdam"
+        },
+        {
+          "name": "Delft"
+        }
+      ]
+    },
+    {
+      "name": "Norway",
+      "flag": "🇳🇴",
+      "cities": [
+        {
+          "name": "Stavanger"
+        },
+        {
+          "name": "Tromsø",
+          "notes": "No Hacking locations reported after the closure of Lugar 34"
+        },
+        {
+          "name": "Ålesund"
+        }
+      ]
+    },
+    {
+      "name": "Poland",
+      "flag": "🇵🇱",
+      "cities": [
+        {
+          "name": "Krakow"
+        },
+        {
+          "name": "Gliwice",
+          "notes": "No hacking locations reported after the closure of Kafo."
+        }
+      ]
+    },
+    {
+      "name": "Portugal",
+      "flag": "🇵🇹",
+      "cities": [
+        {
+          "name": "Aveiro"
+        },
+        {
+          "name": "Braga"
+        },
+        {
+          "name": "Guimarães"
+        },
+        {
+          "name": "Lisbon"
+        },
+        {
+          "name": "Porto"
+        },
+        {
+          "name": "Viana do Castelo",
+          "notes": "No hacking locations reported after the closure of Casinha Boutique Café and Pastelaria Jardim"
+        }
+      ]
+    },
+    {
+      "name": "Singapore",
+      "flag": "🇸🇬",
+      "cities": [
+        {
+          "name": "Outram Park",
+          "notes": "No hacking locations after the closure of Bread & Hearth and Just Coffee"
+        },
+        {
+          "name": "one north"
+        }
+      ]
+    },
+    {
+      "name": "Slovenia",
+      "flag": "🇸🇮",
+      "cities": [],
+      "notes": "See https://github.com/otobrglez/awesome-workplaces-slovenia"
+    },
+    {
+      "name": "South Korea",
+      "flag": "🇰🇷",
+      "cities": [
+        {
+          "name": "Seoul",
+          "notes": "No hacking locations reported after the closure of Hollys Coffee"
+        }
+      ]
+    },
+    {
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "cities": [
+        {
+          "name": "Barcelona"
+        },
+        {
+          "name": "Bilbao"
+        },
+        {
+          "name": "Oviedo"
+        }
+      ]
+    },
+    {
+      "name": "Sweden",
+      "flag": "🇸🇪",
+      "cities": [
+        {
+          "name": "Stockholm"
+        },
+        {
+          "name": "Uppsala"
+        }
+      ],
+      "notes": "In general, you can go to any Wayne's Coffee or Espresso House to get wifi and a power point. Wayne's Coffee wifi is usually a bit spotty compared with the Espresso Houses that I tried, and Espresso House often caters for laptop users with power points under chairs or near tables."
+    },
+    {
+      "name": "Switzerland",
+      "flag": "🇨🇭",
+      "cities": [
+        {
+          "name": "Zurich"
+        }
+      ]
+    },
+    {
+      "name": "Turkey",
+      "flag": "🇹🇷",
+      "cities": [
+        {
+          "name": "Istanbul",
+          "notes": "No hacking location reported after the closure of Istanbul HS."
+        },
+        {
+          "name": "Denizli",
+          "notes": "No hacking location reported after the closure of Denizli HS.\nThe previous link has been taken over."
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "cities": [
+        {
+          "name": "London",
+          "region": "England"
+        },
+        {
+          "name": "Edinburgh",
+          "region": "Scotland"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "flag": "🇺🇸",
+      "cities": [
+        {
+          "name": "Tucson, AZ",
+          "region": "Arizona",
+          "notes": "No hacking locations reported after the closure of Shot in the Dark Cafe."
+        },
+        {
+          "name": "Los Angeles, CA",
+          "region": "California"
+        },
+        {
+          "name": "San Diego, CA",
+          "region": "California"
+        },
+        {
+          "name": "Mountain View, CA",
+          "region": "California"
+        },
+        {
+          "name": "Oakland, CA",
+          "region": "California"
+        },
+        {
+          "name": "Palo Alto, CA",
+          "region": "California"
+        },
+        {
+          "name": "San Francisco, CA",
+          "region": "California"
+        },
+        {
+          "name": "San Jose, CA",
+          "region": "California",
+          "notes": "No locations recommended after the closure of the Caffe Frascati."
+        },
+        {
+          "name": "Santa Monica, CA",
+          "region": "California",
+          "notes": "No locations recommended after the closure of the Refinery."
+        },
+        {
+          "name": "Chicago, IL",
+          "region": "Illinois"
+        },
+        {
+          "name": "Baltimore, MD",
+          "region": "Maryland"
+        },
+        {
+          "name": "Boston, MA",
+          "region": "Massachusetts"
+        },
+        {
+          "name": "Cambridge, MA",
+          "region": "Massachusetts"
+        },
+        {
+          "name": "Somerville, MA",
+          "region": "Massachusetts"
+        },
+        {
+          "name": "Minneapolis, MN",
+          "region": "Minnesota",
+          "notes": "No hacking locations recommended after the closure of Peace Coffee"
+        },
+        {
+          "name": "Columbia, South Carolina",
+          "region": "South Carolina"
+        },
+        {
+          "name": "Austin, TX",
+          "region": "Texas"
+        },
+        {
+          "name": "New York, NY",
+          "region": "New York"
+        },
+        {
+          "name": "Richmond, VA",
+          "region": "Virginia"
+        },
+        {
+          "name": "Bellevue, WA",
+          "region": "Washington"
+        },
+        {
+          "name": "Seattle, WA",
+          "region": "Washington"
+        }
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "country": "Austria",
+      "city": "Vienna",
+      "name": "MetaLab",
+      "link": "https://metalab.at",
+      "wifi": true,
+      "power": true,
+      "notes": "Coffee, Club Mate\nAll kind of activities and talks",
+      "address": "Rathausstraße 6, 1010 Wien",
+      "map": "https://metalab.at/",
+      "hours": "All time as long as a Key member is present"
+    },
+    {
+      "country": "Belgium",
+      "city": "Brussels",
+      "name": "Hackerspace Brussels (HSBXL)",
+      "link": "https://hsbxl.be/",
+      "wifi": true,
+      "power": true,
+      "notes": "Hackerspace Brussels (HSBXL) is a space, dedicated to various aspects of constructive & creative hacking. The space is about 300 square meters, there is a little electronics lab with over 9000 components, a library, and lots of tools. You're always welcome to follow one of the workshops or come to the weekly Tuesday meetings, hack nights or other get-together events.",
+      "address": "Rue des Goujons 152, 1070 Brussels",
+      "map": "https://goo.gl/maps/7UqJcxPrsar",
+      "hours": "Tue 19:00-00:00"
+    },
+    {
+      "country": "Bulgaria",
+      "city": "Sofia",
+      "name": "Fabrika Daga",
+      "link": "https://foursquare.com/v/фабрика-дъга/541969e5498e5713ab53d2ff",
+      "wifi": true,
+      "power": true,
+      "notes": "Different types of coffee, great food",
+      "address": "10 Veslets str., Sofia, Bulgaria",
+      "map": "https://goo.gl/maps/XWFWmDT3nF62",
+      "hours": "Mon-Fri 8:00-22:00,Sat 10:00-22:00, Sun 10:00-20:00"
+    },
+    {
+      "country": "Bulgaria",
+      "city": "Sofia",
+      "name": "SoHo",
+      "link": "http://soho.bg/",
+      "wifi": true,
+      "power": true,
+      "notes": "Co-working space, friendly hosts, artistic setting; has coffee, kitchen, bar and a garden. Entrance fee: 8 EUR to rent a desk",
+      "address": "4 Iskar str., Sofia, Bulgaria",
+      "map": "https://goo.gl/maps/X5X42uPqFJu",
+      "hours": "Mon-Fri 9:00-19:00"
+    },
+    {
+      "country": "Cameroon",
+      "city": "Buea",
+      "name": "ActivSpaces",
+      "link": "https://activspaces.com",
+      "wifi": true,
+      "power": true,
+      "notes": "",
+      "address": "ActivSpaces Buea, Fako Ship Plaza",
+      "map": "https://activspaces.com/",
+      "hours": "Mon-Fri 8:00-21:00, Sat-Sun 9:30-18:00"
+    },
+    {
+      "country": "Canada",
+      "city": "Hamilton",
+      "name": "Mulberry Coffeehouse",
+      "link": "http://www.mulberrycoffeehouse.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Cafe in the former lobby of an 1880s hotel. Great coffee, beer, sweets & sandwiches.",
+      "address": "193 James St N, Hamilton, ON L8R 2L2, Canada",
+      "map": "https://goo.gl/maps/zWdNUs9jNMy",
+      "hours": "Mon-Tue 7:00-22:00, Wed-Fri 7:00-23:30, Sat 8:00-23:30, Sun 8:00-20:00"
+    },
+    {
+      "country": "Canada",
+      "city": "Montréal",
+      "name": "Café Replika",
+      "link": "http://cafereplika.com",
+      "wifi": true,
+      "power": true,
+      "notes": "Turkish coffee, pastries & sandwiches in a chill spot blending rustic & modern decor.",
+      "address": "252 Rue Rachel E, Montréal, QC H2W 1E5",
+      "map": "https://goo.gl/maps/SJfZronENoT2",
+      "hours": "Mon-Fri 8:00-18:00, Sat-Sun 9:00-18:00"
+    },
+    {
+      "country": "Denmark",
+      "city": "Copenhagen",
+      "name": "The Black Diamond",
+      "link": "http://www5.kb.dk/en/dia/",
+      "wifi": true,
+      "power": true,
+      "notes": "The Royal Danish Library / the Black Diamond",
+      "address": "Søren Kierkegaards Plads 1, Copenhagen",
+      "map": "https://goo.gl/maps/FYgBmyrYyEc7h9zR7",
+      "hours": "Mon-Fri 8:00-20:00, Sat 9:00-18:00"
+    },
+    {
+      "country": "Denmark",
+      "city": "Copenhagen",
+      "name": "Copenhagen Coffee Lab",
+      "link": "http://copenhagencoffeelab.com/",
+      "wifi": false,
+      "power": true,
+      "notes": "Roasts and sells their own coffee",
+      "address": "Boldhusgade 6, 1062 København K",
+      "map": "https://goo.gl/maps/nN7zjHsSmcU2",
+      "hours": "Mon-Fri 7:30-17:00, Sat 11:00-17.00"
+    },
+    {
+      "country": "Denmark",
+      "city": "Copenhagen",
+      "name": "The Coffee Collective (Godthåbsvej)",
+      "link": "http://coffeecollective.dk/",
+      "wifi": false,
+      "power": true,
+      "notes": "Coffee connoisseurs: Roasts and sells their own coffee + won several coffee championships (bad cellphone coverage)",
+      "address": "Godthåbsvej 34B, 2000 Frederiksberg",
+      "map": "https://goo.gl/maps/pTQ1iiZqJuF2",
+      "hours": "Mon-Fri 7:30-19:00, Sat 9:00-18:00, Sun 10:00-18:00"
+    },
+    {
+      "country": "Denmark",
+      "city": "Copenhagen",
+      "name": "Emmerys (Store Kongensgade)",
+      "link": "http://www.emmerys.dk/",
+      "wifi": true,
+      "power": true,
+      "notes": "",
+      "address": "Store Kongensgade 97, 1264 København K",
+      "map": "https://goo.gl/maps/BPXXzi37DfE2",
+      "hours": ""
+    },
+    {
+      "country": "Denmark",
+      "city": "Copenhagen",
+      "name": "Emmerys (Store Strandstræde)",
+      "link": "http://www.emmerys.dk/",
+      "wifi": true,
+      "power": true,
+      "notes": "",
+      "address": "Store Strandstræde 21, 1255 København K",
+      "map": "https://goo.gl/maps/rsYsgqpWugy",
+      "hours": ""
+    },
+    {
+      "country": "Denmark",
+      "city": "Copenhagen",
+      "name": "Paludan Bogcafé",
+      "link": "http://www.paludan-cafe.dk",
+      "wifi": true,
+      "power": true,
+      "notes": "Open late",
+      "address": "Fiolstræde 10, 1171 København",
+      "map": "https://goo.gl/maps/BaqeGzohcdC2",
+      "hours": "Mon-Fri 9:00-22:00, Sat-Sun 10:00-22:00"
+    },
+    {
+      "country": "Denmark",
+      "city": "Copenhagen",
+      "name": "Riccos Kaffebar (Sluseholmen)",
+      "link": "http://www.riccos.dk",
+      "wifi": true,
+      "power": "At sofa",
+      "notes": "Make sure to get the rye bread sandwiches. Their advocadomad+kartoffelmad are sublime",
+      "address": "Sluseholmen 28, 2450 København SV",
+      "map": "https://goo.gl/maps/3w6ZXGg6EUo",
+      "hours": "Mon-Sun 8:00-17:45"
+    },
+    {
+      "country": "Denmark",
+      "city": "Copenhagen",
+      "name": "Bevar's",
+      "link": "http://www.bevars.dk",
+      "wifi": true,
+      "power": true,
+      "notes": "Open late",
+      "address": "Ravnsborggade 10B, 2200 København",
+      "map": "https://goo.gl/maps/9x8KcbPzN7B2",
+      "hours": "Mon 9:30—23:00, Tue-Wed 9:30—24:00, Thu 9:30—2:00, Fri 9:30—3:00, Sat 10:00—3:00, Sun 10:00—21:30"
+    },
+    {
+      "country": "Estonia",
+      "city": "Tallinn",
+      "name": "K-Space",
+      "link": "https://k-space.ee/",
+      "wifi": "10G+10G",
+      "power": "25kW + UPS",
+      "notes": "- Chaostreff weekly on Thursdays @ 18:00\n- The only hackerspace with a server room (according to [hackerspaces.org](https://wiki.hackerspaces.org/K-space.ee))\n- Various equipment to print, engrave and cut (everything but yourself)\n- Bees, honey\n- Quiet office, if you don't have time for fun",
+      "address": "Akadeemia tee 21/1",
+      "map": "https://what3words.com/firm.promises.dolphins",
+      "hours": "24/7",
+      "amenities": {
+        "Coffee": true,
+        "Food": true,
+        "Shower": true
+      },
+      "details": "Food: Vending Machine + Cafés and Diners + Convenience stores"
+    },
+    {
+      "country": "France",
+      "city": "Lille",
+      "name": "Café Citoyen",
+      "link": "https://cafecitoyen.org/",
+      "wifi": true,
+      "power": null,
+      "notes": "Community-owned (see their website for details of their organisation) and encouraging of event hosting and other activities. Café with great food and many speciality beers.",
+      "address": "7 Pl. du Vieux Marché aux Chevaux, 59000 Lille",
+      "map": "https://goo.gl/maps/DC4ge4iJMVLaS7vt7",
+      "hours": "Mon-Tues 11:02 AM-10:01 PM, Wed-Fri 11:00 AM-11:58PM, Sat 14:00 PM-11:58 PM",
+      "climatization": null
+    },
+    {
+      "country": "France",
+      "city": "Nice",
+      "name": "Copenhagen Coffee Lab",
+      "link": "https://copenhagencoffeelab.com/cafes/cafes-france/nice",
+      "wifi": true,
+      "power": true,
+      "notes": "Copenhagen Coffee Lab is a coffee shop chain that provides a functional environment for remote work. Its locations are equipped with Wi-Fi and power outlets. The interiors feature a minimalist design, and the menu includes coffee roasted in-house, as well as a selection of food. It is a suitable option for individuals seeking a place to work.",
+      "address": "47 Rue de France, 06000 Nice",
+      "map": "https://maps.app.goo.gl/gqhGPJxrF8E7MX479",
+      "hours": "Mon-Sun 7AM - 7PM",
+      "climatization": true,
+      "branches": [
+        {
+          "wifi": true,
+          "power": true,
+          "climatization": true,
+          "address": "16 Bd Jean Jaurès, 06300 Nice",
+          "map": "https://maps.app.goo.gl/UMxuAM5Jmmdw5ek8A",
+          "hours": "Mon-Sun 7AM - 7PM"
+        }
+      ]
+    },
+    {
+      "country": "France",
+      "city": "Paris",
+      "name": "KB CafeShop",
+      "link": null,
+      "wifi": true,
+      "power": false,
+      "notes": "Speciality French Coffee Makers",
+      "address": "53 Avenue Trudaine, 75009 Paris",
+      "map": "https://maps.app.goo.gl/tSkP9PHT5PUPPGMW9",
+      "hours": "Mon-Fri 7:30-18:30, Sat-Sun: 9:00-18:30"
+    },
+    {
+      "country": "France",
+      "city": "Paris",
+      "name": "Le Progrès",
+      "link": "http://www.tripadvisor.com/Restaurant_Review-g187147-d1171207-Reviews-Le_Progres-Paris_Ile_de_France.html",
+      "wifi": true,
+      "power": false,
+      "notes": "",
+      "address": "7 Rue des Trois Frères, 75018 Paris",
+      "map": "https://goo.gl/maps/EPuXWaLcKa22",
+      "hours": ""
+    },
+    {
+      "country": "France",
+      "city": "Paris",
+      "name": "After Place Louvre",
+      "link": "http://www.anticafe.eu/louvre",
+      "wifi": true,
+      "power": true,
+      "notes": "You pay 5 euros per hour and everything on the menu is free.",
+      "address": "10 Rue Richelieu, 75001 Paris",
+      "map": "https://goo.gl/maps/RAFpjLLeSPJ2",
+      "hours": "Mon-Fri 9:00-22:30, Sat-Sun 10:00-21.30",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/4986816433.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "France",
+      "city": "Paris",
+      "name": "Bibliothèque Sainte-Geneviève",
+      "link": "http://www-bsg.univ-paris1.fr",
+      "wifi": true,
+      "power": true,
+      "notes": "After a rather quick and free registration process, you get a fancy card and get to come back and enjoy this library's ambience.",
+      "address": "10 place du Panthéon (Rue Valette) 75005 Paris",
+      "map": "https://goo.gl/maps/UpYmgQVLzML2",
+      "hours": "Mon–Sat 10:00 AM–10:00 PM"
+    },
+    {
+      "country": "Germany",
+      "city": "Berlin",
+      "name": "c-base",
+      "link": "https://www.c-base.org/",
+      "wifi": true,
+      "power": true,
+      "notes": "A weird old hackspace that masquerades as an alien ship, or vice versa. Good for hacking in dark corners with lots of Club Mate. Non-smoker not friendly. You may need a member to let you in, or to stay for a longer period of time.",
+      "address": "Rungestraße 20, 10179 Berlin, Germany",
+      "map": "https://goo.gl/maps/KuJq77w99Tn",
+      "hours": "Variable",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/C-base"
+        }
+      ]
+    },
+    {
+      "country": "Germany",
+      "city": "Berlin",
+      "name": "St. Oberholz",
+      "link": "http://sanktoberholz.de/en/coffee/",
+      "wifi": true,
+      "power": true,
+      "notes": "famous 2-story startup-beloved bar-restaurant; english-speaking staff.",
+      "address": "Rosenthaler Str. 72A, 10437 Berlin",
+      "map": "https://goo.gl/vWXWvD",
+      "hours": "Mon-Thu 08:00-00:00, Fri 08:03:00, Sat 09:00-03:00, Sun 09:00-00:00"
+    },
+    {
+      "country": "Germany",
+      "city": "Dresden",
+      "name": "ascii",
+      "link": "http://ascii-dresden.de",
+      "wifi": "(eduroam only)",
+      "power": true,
+      "notes": "Café inside the faculty of Computer Science of the Dresden University of Technology;\nalways filled with friendly and helpful people, no matter the topic",
+      "address": "Nöthnitzerstr. 46, 01187 Dresden",
+      "map": "https://goo.gl/maps/74VwX2opdDG2",
+      "hours": "Mon-Thu 9:00-17:00; Fri 9:00-15:00"
+    },
+    {
+      "country": "Germany",
+      "city": "Hamburg",
+      "name": "attraktor",
+      "link": "https://blog.attraktor.org/",
+      "wifi": true,
+      "power": true,
+      "notes": "Makerspace with lots of tools. You may need a member to let you in.",
+      "address": "Eschelsweg 4, 22767 Hamburg",
+      "map": "https://goo.gl/maps/hYt8h5hKfgF2",
+      "hours": "[Variable](https://blog.attraktor.org/tuerstatus-faq/)"
+    },
+    {
+      "country": "Germany",
+      "city": "Hamburg",
+      "name": "CCC Hamburg",
+      "link": "https://www.hamburg.ccc.de/",
+      "wifi": true,
+      "power": true,
+      "notes": "Hackerspace of the CCC Hamburg. You may need a member to let you in.",
+      "address": "Zeiseweg 9, 22765 Hamburg",
+      "map": "https://goo.gl/maps/kBtfZNjEfjv",
+      "hours": "[Variable](https://wiki.hamburg.ccc.de/Calendar)"
+    },
+    {
+      "country": "Germany",
+      "city": "Jena",
+      "name": "Café Rossi",
+      "link": null,
+      "wifi": true,
+      "power": true,
+      "notes": "Next to the university; below the local hackspace\nhome-baked cake and pastries;",
+      "address": "Krautgasse 26, 07743 Jena",
+      "map": "https://maps.app.goo.gl/QaMgf3d5WXtuJRvPA",
+      "hours": "Mon-Fri 07:30–19:00; Sat 10:00–17:00"
+    },
+    {
+      "country": "Germany",
+      "city": "Munich",
+      "name": "Lost Weekend",
+      "link": "http://lostweekend.de",
+      "wifi": true,
+      "power": true,
+      "notes": "Trendy coffee place + bookstore + vegan food; always filled with students during the weekend",
+      "address": "Schellingstr. 3, 80799 Munich",
+      "map": "https://goo.gl/maps/XjseoLrhLS92",
+      "hours": "Mon-Fri 8:00-20:00; Sat 10:00-20:00; Sun 12:00-18:00"
+    },
+    {
+      "country": "Italy",
+      "city": "Rome",
+      "name": "Cafe Peru",
+      "link": "http://www.caffeperu.it/",
+      "wifi": true,
+      "power": true,
+      "notes": "Nice little coffee, they have home-made pastries and good coffee (it is hidden in a beautiful location)",
+      "address": "Via di Monserrato, 46, 00186 Roma",
+      "map": "https://goo.gl/maps/HXioZUdXoPS2",
+      "hours": "Mon-Thu 6:00-14:00, Fri-Sat 6:00-14:30, Sun 9:00-21:00"
+    },
+    {
+      "country": "Japan",
+      "city": "Nagoya",
+      "name": "Trunk Coffee",
+      "link": "http://www.trunkcoffee.com",
+      "wifi": true,
+      "power": true,
+      "notes": "Super hipster, great music, really take their coffee seriously. They roast their own coffee.",
+      "address": "2 Chome-28 Izumi, Higashi Ward, Nagoya, Aichi Prefecture",
+      "map": "https://goo.gl/maps/HbL87xYSzsA2",
+      "hours": "月～木／9:30-21:00　金／9:30-22:00　土／9:00-22:00　日・祝／9:00-19:00",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/5777729518.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "city": "Tokyo",
+      "name": "Fuglen",
+      "link": "http://www.fuglen.com/japanese/",
+      "wifi": true,
+      "power": true,
+      "notes": "Scandinavian cafe with some seats, great coffee, nice music, and a hipster vibe",
+      "address": "1 Chome-16-11 Tomigaya, 渋谷区 Tokyo 151-0063, Japan",
+      "map": "https://goo.gl/maps/QyW3BodxKiK2",
+      "hours": "Mon-Tue: 8am-10pm, Wed-Thu: 8am-1am, Fri: 8am-2am, Sat: 9am-2am, Sun: 9am-12am"
+    },
+    {
+      "country": "Japan",
+      "city": "Tokyo",
+      "name": "Open Source Cafe",
+      "link": "http://www.osscafe.net/ja/",
+      "wifi": true,
+      "power": true,
+      "notes": "Small hack-cafe with good people and vibes\n\n**_NOTE:_** Potentially closed. Needs confirmation.",
+      "address": "〒155-0033 Tokyo, Setagaya, Daita, 6 Chome−11−14, G1",
+      "map": "https://goo.gl/maps/ek2VPvXcVjA2",
+      "hours": "Daily: 10:00-20:00. Closed Fridays."
+    },
+    {
+      "country": "Lithuania",
+      "city": "Vilnius",
+      "name": "Knygynas DRAUGYSTĖ",
+      "link": "https://vaga.lt/knygynas/draugyste-knygynas-gedimino-pr-2-vilnius",
+      "wifi": true,
+      "power": true,
+      "notes": "A cafe connected to a bookshop. Very tolerant of hacker types who never leave. Wifi is about 8mbit, and fairly stable. Most speak enough English you can order a coffee, and the coffee is good. Cow milk only.",
+      "address": "Gedimino pr. 2-4, Vilnius 01103, Lithuania",
+      "map": "https://goo.gl/maps/cyxVp2RshEy",
+      "hours": "9–21"
+    },
+    {
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "name": "Dwaze Zaken",
+      "link": "http://www.dwazezaken.nl/",
+      "wifi": true,
+      "power": true,
+      "notes": "Near the Amsterdam Central Station; Good food; Live music every Monday starting at 20:00",
+      "address": "Prins Hendrikkade 50, 1012 AC Amsterdam, Netherlands",
+      "map": "https://goo.gl/maps/fZ1feyFpyMn",
+      "hours": "Mon-Sat 9:00-00:00, Sun 9:00-17:30"
+    },
+    {
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "name": "YsBreeker",
+      "link": "http://www.deysbreeker.nl/",
+      "wifi": true,
+      "power": true,
+      "notes": "Big beautiful and friendly cafe. Incredibly fast wifi and tons of seating. Very good food and high-quality coffee drinks.",
+      "address": "Weesperzijde 23, 1091 EC Amsterdam, Netherlands",
+      "map": "http://goo.gl/qLPEjU",
+      "hours": "Sun-Thu 8AM-1AM, Fri-Sat 8AM-2AM"
+    },
+    {
+      "country": "Netherlands",
+      "city": "Delft",
+      "name": "Kek",
+      "link": "http://www.kekdelft.nl/",
+      "wifi": true,
+      "power": true,
+      "notes": "Near the Delft Central Station; Good food; Hipster place; Has a small store (great for last minute gifts)",
+      "address": "Voldersgracht 27, Delft, Netherlands",
+      "map": "https://goo.gl/maps/PUKMd1YMKPD2",
+      "hours": "Mon-Fri 8:30-18:00, Sat-Sun 9:00-18:00"
+    },
+    {
+      "country": "Norway",
+      "city": "Stavanger",
+      "name": "Kokko",
+      "link": "https://kokkostore.no/",
+      "wifi": true,
+      "power": true,
+      "notes": "Roasters, Architecture, Design, Books.",
+      "address": "Østervåg 43",
+      "map": "https://maps.app.goo.gl/4zyiRWxnrjWX4cH3A",
+      "hours": "Mon-Thu 10:00-19:00, Fri-Sat 10:00-01:00, Sun 11:00-18:00"
+    },
+    {
+      "country": "Norway",
+      "city": "Ålesund",
+      "name": "Racoon coffee and More",
+      "link": "https://www.facebook.com/Racoon-Coffee-More-as-303455009847582/",
+      "wifi": true,
+      "power": true,
+      "notes": "",
+      "address": "Kongens gate 6",
+      "map": "https://her.is/2qR96l4",
+      "hours": "Mon-Thu 7:30-17:00, Fri 7:30-23:00, Sat 10:00-17:00, Sun 12:00-17:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Krakow",
+      "name": "Karma Coffee",
+      "link": "http://www.karmaroasters.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Awesome coffee shop. Multiple locations, only been to this one (closest to main square). Not too many seats, but fast wifi.",
+      "address": "Krupnicza 12, 31-123 Kraków",
+      "map": "https://goo.gl/maps/Q7GAvneeUiu",
+      "hours": "Mon-Fri 8:00-20:00, Sat-Sun 10:00-19:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Krakow",
+      "name": "Blossom",
+      "link": "https://www.facebook.com/BlossomCoffeeAndFood/",
+      "wifi": true,
+      "power": true,
+      "notes": "Great coffee and food at reasonable prices.",
+      "address": "Rakowicka 20A, 31-510 Kraków",
+      "map": "https://goo.gl/maps/YbrduK8vuKv",
+      "hours": "Mon-Sat 8:00-20:00, Sun 8:00-19:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Krakow",
+      "name": "Café Lisboa",
+      "link": "https://www.facebook.com/cafelisboa.krakow/",
+      "wifi": true,
+      "power": "x",
+      "notes": "Solid coffee in a portuguese ambience. Calm music, lovely summer garden. A tiny spot but never loud. Great pasteis de nata, lunch options too.",
+      "address": "33-332, Dolnych Młynów 3, 33-332 Kraków",
+      "map": "https://goo.gl/maps/qJ1DVt4jAU92",
+      "hours": "Mon-Wed 08:00-20:00, Thu-Fri 08:00-21:00, Sat-Sun 10:00-20:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Krakow",
+      "name": "Café Tektura",
+      "link": "https://www.facebook.com/TEKTURAcafe/",
+      "wifi": true,
+      "power": true,
+      "notes": "Great coffee, with multiple brew choices, and sound food. Smallish and usually quiet.",
+      "address": "Krupnicza 7, 33-332 Kraków",
+      "map": "https://goo.gl/maps/UJ3uijZZAcA2",
+      "hours": "Mon-Sun 08:00-21:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Krakow",
+      "name": "Coffee Corner",
+      "link": "http://www.coffeecorner.pl/",
+      "wifi": true,
+      "power": true,
+      "notes": "Good coffee and tea, right in the middle of the main railway station. Can get busy but usually not very loud. Plenty of electrical plugs available.",
+      "address": "Pawia 5a, 31-154 Kraków",
+      "map": "https://goo.gl/maps/XkhhquuUZ252",
+      "hours": "Mon-Sun 05:00-22:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Krakow",
+      "name": "Spółdzielnia Ogniwo",
+      "link": "http://ogniwo.org/",
+      "wifi": true,
+      "power": true,
+      "notes": "Friendly cooperative bookstore cafe in the Kazimierz district. On offer coffees and teas from independed producents from all around the world.",
+      "address": "Paulińska 28, first floor, 31-065 Kraków",
+      "map": "https://goo.gl/maps/Xhwzcabr9Wp",
+      "hours": "Mon-Sun 16:00-22:00"
+    },
+    {
+      "country": "Portugal",
+      "city": "Aveiro",
+      "name": "NATA Lisboa",
+      "link": "https://natalisboa.com",
+      "wifi": true,
+      "power": true,
+      "notes": "Small modern place in the  city \"centre\". Calm, clean, a good variety of tapas to eat. Speciality natas.",
+      "address": "Praça Marquês de Pombal 3, 3810-076 Aveiro",
+      "map": "https://g.page/nata-lisboa-aveiro",
+      "hours": "Tue-Sun 09:00-19:00"
+    },
+    {
+      "country": "Portugal",
+      "city": "Braga",
+      "name": "Nórdico Coffee Shop & Brunch",
+      "link": "https://www.facebook.com/Nordicocoffeeshop/",
+      "wifi": true,
+      "power": true,
+      "notes": "Specialty coffee and brunch in the city center. Calm, clean, great food, even\nbetter coffee.",
+      "address": "R. do Anjo 90A, 4700-305 Braga",
+      "map": "https://goo.gl/maps/L2yeswCyJoG2",
+      "hours": "Mon: 12-19h, Wed-Sat: 10h30-19h, Sun: 11-17h",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/7911413495.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Braga",
+      "name": "Café São Martinho",
+      "link": null,
+      "wifi": true,
+      "power": true,
+      "notes": "Small, unknown café near the city stadium. Has a pool table, small indoor garden, a small terrace, smoker and non-smoker areas. Not the regular hacker café, but an actual place for hackers that want some quiet place to be during the day, away from the commotion of the city center.",
+      "address": "Rua de São Rosendo - nr 17, 4700-099 Braga",
+      "map": "https://goo.gl/maps/F76rgZNjvF92",
+      "hours": "Mon-Thu 7:30 - 21:00, Fri-Sat 7:30 - 22:00, Sun 7:30-14:00",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/5678886940.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Braga",
+      "name": "Centro Comercial Nova Arcada",
+      "link": "http://www.novaarcada.pt/",
+      "wifi": true,
+      "power": true,
+      "notes": "Shopping mall just outside Braga, surprisingly very quiet during the week and many people go there to study/work. There is free WiFi provided by the mall, you just need to re-login every 45 or so minutes (I hacked away [this script](https://gist.github.com/ntfc/cd37a3b822183b1741f132247197a1eb) to automate the process, seemed to work for a whole afternoon). There are power plugs available, restaurants and cafes are on the same floor and free bus from/to city center during the week.",
+      "address": "Avenida de Lamas, nº 100 União de Freguesias Real, Dume e Semelhe 4700 Braga",
+      "map": "https://goo.gl/maps/gGLiRqiWK9k",
+      "hours": "Mon-Thu, Sun 10:00 - 23:00; Fri-Sat 10:00 - 24:00"
+    },
+    {
+      "country": "Portugal",
+      "city": "Guimarães",
+      "name": "Espaço Guimarães",
+      "link": "https://espaco-guimaraes.klepierre.pt",
+      "wifi": true,
+      "power": true,
+      "notes": "Shopping mall just outside Guimarães. There is free WiFi provided by the mall, you just need to re-login once in a while. There is a big offer in power outlets on the restaurant zone. There is also a free shuttle between the shopping and the city (currently suspended due to the pandemic).",
+      "address": "R. 25 de Abril 210, 4835-400 Silvares",
+      "map": "https://goo.gl/maps/nQwiW3qHkvUkJz46A",
+      "hours": "Mon-Thu, Sun 10:00 - 23:00; Fri-Sat 10:00 - 24:00"
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Amélia",
+      "link": "http://ilovenicolau.com",
+      "wifi": true,
+      "power": true,
+      "notes": "Nice place with really nice environment and laptop friendly!",
+      "address": "R. Ferreira Borges 101, 1350-128 Lisboa",
+      "map": "https://goo.gl/maps/Bi2T5KDHpa82",
+      "hours": "9am - 9pm",
+      "climatization": "❄️",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/7625788478.png",
+          "alt": ""
+        }
+      ],
+      "details": "Wifi pw: `ilovenicolau`"
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Choupana Café",
+      "link": "http://4sq.com/XuO7me",
+      "wifi": true,
+      "power": null,
+      "notes": "",
+      "address": "Avenida da República, 25 A – Saldanha",
+      "map": "https://goo.gl/maps/WLA3JDrVkY12",
+      "hours": "Sun-Sat 7:00 - 20:00"
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Confeitaria Lisboa",
+      "link": "http://4sq.com/1JRQG4q",
+      "wifi": true,
+      "power": true,
+      "notes": "Well lit, great croissants.",
+      "address": "Av. Joao XXI Lisboa",
+      "map": "https://goo.gl/AadA8A",
+      "hours": "Mon-Sat 7:30AM:8PM",
+      "climatization": "❄️/♨️"
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Copenhagen Coffee Lab, Lisboa",
+      "link": "http://copenhagencoffeelab.com/cafe-at-rua-nova-da-piedade/",
+      "wifi": true,
+      "power": false,
+      "notes": "Pour over, aeropress, espressoo - this place has got it all.",
+      "address": "1200 192, R. Nova da Piedade 10, 1200-405 Lisboa",
+      "map": "https://goo.gl/maps/PGwRAsp5mhA2",
+      "hours": "",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/6156014466.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Ler Devagar",
+      "link": "http://www.lerdevagar.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Fantastic library with a vintage collection of books. Make sure to taste 'bolo da marta' on the first floor.",
+      "address": "Desenvolvimento e PatrocínioRua Rodrigues Faria,n. 103 - Ed. G - 0.3, 1300-501 LISBOA",
+      "map": "https://goo.gl/maps/AgAc47QqSts",
+      "hours": "",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/6152715433.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Fábrica Coffee Roasters",
+      "link": "http://4sq.com/1dQaY6h",
+      "wifi": false,
+      "power": false,
+      "notes": "One of the places in Lisbon where they actually understand coffee.",
+      "address": "Rua Portas De Santo Antão, 136, Lisbon, Portugal",
+      "map": "https://goo.gl/maps/6cYBbdg82rv",
+      "hours": ""
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Padaria Portuguesa - Cais do Sodré",
+      "link": "https://apadariaportuguesa.pt",
+      "wifi": true,
+      "power": true,
+      "notes": "One of the many Padaria Portuguesa bakeries, delivious sweets and sandwiches.",
+      "address": "Av. 24 de Julho 1G, 1200-425 Lisboa",
+      "map": "https://goo.gl/maps/6szBk5Tsaaq",
+      "hours": "7am - 10:45pm",
+      "climatization": "❄️",
+      "images": [
+        {
+          "url": "http://beta.speedtest.net/result/6946089256.png",
+          "alt": ""
+        }
+      ],
+      "details": "Wifi pw: `portuguesa`"
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "name": "Tartine",
+      "link": "http://tartine.pt/",
+      "wifi": true,
+      "power": true,
+      "notes": "",
+      "address": "R. Serpa Pinto 15A, 1200-026 Lisboa",
+      "map": "https://goo.gl/maps/NNnXK6LkzFJ2",
+      "hours": "",
+      "climatization": "❄️/♨️",
+      "images": [
+        {
+          "url": "http://beta.speedtest.net/result/6628785269.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Porto",
+      "name": "Armazem do caffe - Leca da Palmeira",
+      "link": null,
+      "wifi": true,
+      "power": true,
+      "notes": "Has amazing view to the beach. Its quiet, has a lot of power sockets, coffee its good, food its good and cheap",
+      "address": "R. António Nobre 17, 4450-618 Leça da Palmeira",
+      "map": "https://goo.gl/maps/4KR71dKDSxjjLzuR8",
+      "hours": "8:30am - 7:00pm",
+      "images": [
+        {
+          "url": "https://user-images.githubusercontent.com/19710754/183682207-df364826-3299-4945-9962-39e9996d177c.png",
+          "alt": "Screenshot from 2022-08-09 15-51-59"
+        }
+      ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Porto",
+      "name": "Embaixada",
+      "link": "https://embaixadaporto.com",
+      "wifi": true,
+      "power": true,
+      "notes": "Quiet cafe with nice music, empty upstairs, great salad, and cool dances at night.",
+      "address": "Praça de Carlos Alberto 121, Porto, Portugal",
+      "map": "https://goo.gl/maps/EkUoagQm5Ym",
+      "hours": "",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/5456704202.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Porto",
+      "name": "Mesa 325",
+      "link": "http://4sq.com/28XN73L",
+      "wifi": true,
+      "power": true,
+      "notes": "Good spot to while away a day with plenty of outlets, great coffee and cheap eats.",
+      "address": "Av. de Camilo 325, Porto, Portugal",
+      "map": "https://goo.gl/maps/aVZ1cFWQatT2",
+      "hours": "Mon - Fri 8:30am-7:00pm, Sat 10:00am - 7:00pm",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/5425343488.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Porto",
+      "name": "Café Candelabro",
+      "link": "https://www.cafecandelabro.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Coffee shop, library and bookshop right in the center of Porto.",
+      "address": "Rua da Conceição 2, Porto, Portugal",
+      "map": "https://goo.gl/maps/fDQuuCgAZPZSgdgt7",
+      "hours": "Sat 4:00pm - 2:00am, Sunday 4:00pm - 12:00am, Monday 1:00pm - 2:00am, Tuesday - Friday 10:30am - 2:00am"
+    },
+    {
+      "country": "Singapore",
+      "city": "one north",
+      "name": "Jimmy Monkey",
+      "link": "http://www.jimmymonkey.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Friendly to keyboard warriors, they also do a selection of simple-done-right munchies.",
+      "address": "9 one-north gateway, #01-51 one-north residences, Singapore 138643",
+      "map": "https://goo.gl/maps/oJ85HFm9QKQ2",
+      "hours": "Daily 7:00AM–6.00PM"
+    },
+    {
+      "country": "Spain",
+      "city": "Barcelona",
+      "name": "Federal Café",
+      "link": "http://federalcafe.es/barcelona-gotic/",
+      "wifi": true,
+      "power": true,
+      "notes": "Café with great natural lightning and delicious food",
+      "address": "Passatge de la Pau, 11",
+      "map": "https://goo.gl/maps/o8dbgysDLbw",
+      "hours": ""
+    },
+    {
+      "country": "Spain",
+      "city": "Barcelona",
+      "name": "Ideal",
+      "link": "http://4sq.com/14xZ71H",
+      "wifi": true,
+      "power": true,
+      "notes": "Cozy coffee shop which also serves natural juices and tasty food. Has a nice terrace on the back.",
+      "address": "Marià Aguiló, 99, 08005 Barcelona Catalonia",
+      "map": "https://maps.app.goo.gl/WVBgtn3eNFsdvKuEA",
+      "hours": "",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/5453643373.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Barcelona",
+      "name": "Morrow Coffee",
+      "link": "https://morrowcoffee.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Coffee shop with a multicultural vibe. Good music and great people.",
+      "address": "Av. Gran Vía de les Corts Catalanes 403 Barcelona, Spain, 08015 Barcelona",
+      "map": "https://goo.gl/maps/qymLhQmKQrRC9MDFA",
+      "hours": ""
+    },
+    {
+      "country": "Spain",
+      "city": "Barcelona",
+      "name": "Origin. Speciality Coffee",
+      "link": null,
+      "wifi": true,
+      "power": "⛔",
+      "notes": "Coffeshop with a Zen vibe. Quite nice place to work at if you have to focus.\n\n⛔ Phone Calls and Conference Calls are not allowed.",
+      "address": "Carrer de Manso, 17, L'Eixample, 08015 Barcelona",
+      "map": null,
+      "hours": "Tue-Sun 09:00 - 06:00 pm",
+      "climatization": true,
+      "images": [
+        {
+          "url": "https://www.speedtest.net/result/18052522866.png",
+          "alt": "Speedtest result"
+        }
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Barcelona",
+      "name": "ÖSS Kaffe Barcelona",
+      "link": "https://www.instagram.com/osskaffe.es/",
+      "wifi": true,
+      "power": true,
+      "notes": "Friendly place to work and drink Coffee in El Raval. The staff is great.",
+      "address": "C/ de Joaquín Costa, 26, 08001 Barcelona, Espanha",
+      "map": "https://goo.gl/maps/PhKVDsLp1WbHLA2z7",
+      "hours": ""
+    },
+    {
+      "country": "Spain",
+      "city": "Barcelona",
+      "name": "52 Moments",
+      "link": null,
+      "wifi": true,
+      "power": true,
+      "notes": "Cafe with lots of free tables (most of which have a power socket nearby) since most people only come for takeaway. Staff mostly speaks a little English, enough to communicate. Fairly loud, bring a headset, not ideal for meeting heavy days.",
+      "address": "C. de Rocafort, 35, 08015 Barcelona",
+      "map": "https://goo.gl/maps/bUuKBrot4EWwnp1E9",
+      "hours": "Mo-Su 06:00-22:00",
+      "images": [
+        {
+          "url": "https://www.speedtest.net/result/11650923969.png",
+          "alt": "Speedtest result"
+        }
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Bilbao",
+      "name": "Santander Work Café - Banco Santander",
+      "link": "https://www.workcafe.es/en/home/oficinas-work-cafe/120-8920--PAIS-VASCO-Bilbao-Work-Cafe-Bilbao",
+      "wifi": true,
+      "power": true,
+      "notes": "Central location inside the bank. Free signup needed but no reservation. Santander customers have discounts in the café. Is possible to book meeting rooms.",
+      "address": "Federico Moyúa Plaza, 8, Abando, 48009 Bilbao, Bizkaia, Spain",
+      "map": "https://goo.gl/maps/2vtSB2ojg1rP9mY28",
+      "hours": "Mo-Fr 8:30am - 7pm (2:30pm in August)",
+      "climatization": true
+    },
+    {
+      "country": "Spain",
+      "city": "Oviedo",
+      "name": "26Grados",
+      "link": "http://www.26grados.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Super central, powerful wifi and awesome biscuits.",
+      "address": "Calle Rosal, 13, 33009 Oviedo, Asturias",
+      "map": "https://goo.gl/maps/btPUB2EHodR2",
+      "hours": "",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/5453643373.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "Sweden",
+      "city": "Stockholm",
+      "name": "Café Fåtöljen",
+      "link": "http://cafefatoljen.com",
+      "wifi": true,
+      "power": true,
+      "notes": "Coffee is okay. Open access point, ~7mbit down on average, 1mbit up. Ample power. Very quiet and very close to the metro.\nMultiple locations",
+      "address": "Götgatan 14, 118 46 Stockholm, Sweden",
+      "map": null,
+      "hours": "9–23"
+    },
+    {
+      "country": "Sweden",
+      "city": "Stockholm",
+      "name": "Café Pascal",
+      "link": "https://cafepascal.se",
+      "wifi": true,
+      "power": "Some",
+      "notes": "The shared wifi at the time was 200mbit down, 40mbit up. Excellent food, excellent coffee. Not a good long term working spot, but great to upload an iOS app while eating and drinking brilliant food.",
+      "address": "Norrtullsgatan 4, 113 29 Stockholm, Sweden",
+      "map": null,
+      "hours": "7–19"
+    },
+    {
+      "country": "Sweden",
+      "city": "Uppsala",
+      "name": "Cafe Linné",
+      "link": "https://www.facebook.com/cafelinne/",
+      "wifi": true,
+      "power": "Some",
+      "notes": "Nice place. Food is a bit pricey but very good. Coffee is good. English is understood, as are foreign cards. Wifi is good enough. Open ridiculously late!",
+      "address": "Svartbäcksgatan 22, 75 332 Uppsala, Sweden",
+      "map": null,
+      "hours": "8–22"
+    },
+    {
+      "country": "Switzerland",
+      "city": "Zurich",
+      "name": "Boreal Coffee Shop - Talacker",
+      "link": "http://www.borealcoffee.ch/",
+      "wifi": true,
+      "power": "Some plugs",
+      "notes": "Very nice coffee, spacious, good tables to work and a bunch of couches.",
+      "address": "Talacker 41 CH-8001 Zürich",
+      "map": null,
+      "hours": "Mon - Fri: 07:00 - 19:00 Sat - Sun: 09:00 - 19:00",
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/7234244439.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "city": "London",
+      "name": "London Hackspace",
+      "link": "https://london.hackspace.org.uk/",
+      "wifi": true,
+      "power": true,
+      "notes": "Access to C&C Mill, Laser cutter, 3d printer(s) & more. Food & drinks available\nreopened 03-07-2024",
+      "address": "447 Hackney Road, London, E2 9DY",
+      "map": "https://goo.gl/maps/iyzxMYzKocw",
+      "hours": "24/7 (Members Only)"
+    },
+    {
+      "country": "United Kingdom",
+      "city": "Edinburgh",
+      "name": "Edinburgh Hacklab",
+      "link": "https://edinburghhacklab.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Edinburgh Hacklab is part of the worldwide movement of Hackerspaces - shared spaces for people who mess around with technology for fun.",
+      "address": "1 Summerhall, Edinburgh, EH9 1PL",
+      "map": "https://goo.gl/maps/JNmhHj7JoVn",
+      "hours": "Open night every tuesday"
+    },
+    {
+      "country": "United States",
+      "city": "Los Angeles, CA",
+      "name": "The Cow's End Cafe",
+      "link": null,
+      "wifi": true,
+      "power": true,
+      "notes": "Casually cow-themed cafe and deli, with lots of 1st and 2nd floor seating,\nliterally a block from the Pacific Ocean.",
+      "address": "34 Washington Blvd, Venice, CA 90292",
+      "map": "https://goo.gl/maps/Swe3G5wnFuy",
+      "hours": "6AM - 9PM"
+    },
+    {
+      "country": "United States",
+      "city": "San Diego, CA",
+      "name": "Vinaka Cafe",
+      "link": null,
+      "wifi": true,
+      "power": true,
+      "notes": "Very Californian and laid back. Common spot for locals with wonderful food\nand ice cream.",
+      "address": "300 Carlsbad Village Dr #211, Carlsbad, CA 92008",
+      "map": "https://goo.gl/maps/x9ReUJVpnYD2",
+      "hours": "7AM - 10PM"
+    },
+    {
+      "country": "United States",
+      "city": "Mountain View, CA",
+      "name": "Red Rock Coffee",
+      "link": null,
+      "wifi": true,
+      "power": true,
+      "notes": "Red walls set the mood at a cafe where art & live music are often served with the coffee & snacks",
+      "address": "201 Castro St, Mountain View, CA 94041",
+      "map": "https://goo.gl/maps/PGtEs1GB6Wo",
+      "hours": "Mon-Thu 7:00-22:00, Fri 7:00-23:00, Sat 8:00-23:00, Sun 8:00-20:00"
+    },
+    {
+      "country": "United States",
+      "city": "Oakland, CA",
+      "name": "Hudson Bay Cafe",
+      "link": null,
+      "wifi": true,
+      "power": true,
+      "notes": "Very sunny, cozy spot with tasty coffee and food. Right on the street corner\nfor optimal people-watching.",
+      "address": "5401 College Ave, Oakland, CA 94618",
+      "map": "https://maps.app.goo.gl/Aoc8smv18wRHi1Lw9",
+      "hours": "Weekdays: 6AM - 6PM, Weekends: 7AM - 6PM"
+    },
+    {
+      "country": "United States",
+      "city": "Palo Alto, CA",
+      "name": "Backyard Brew",
+      "link": "https://aoccoffee.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Outdoor caffee in backyard with tents to shelter you from sun/rain. Open all-year round.\ntemporarily closed",
+      "address": "444 California Ave, Palo Alto, CA 94301",
+      "map": "https://goo.gl/maps/8hugtvc2vUM2",
+      "hours": "Mon-Sat 8:00-17:00, Sun 8:00-15:00",
+      "amenities": {
+        "Coffee": "great"
+      },
+      "images": [
+        {
+          "url": "https://www.speedtest.net/result/7995445392.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "city": "San Francisco, CA",
+      "name": "Sightglass Coffee",
+      "link": "https://sightglasscoffee.com/",
+      "wifi": "Nope",
+      "power": "Nope",
+      "notes": "Even though no-wifi and no power plugs, still worth visiting because it is very vibrant space, with cool vibe.",
+      "address": "270 7th St, San Francisco, CA 94103",
+      "map": "https://goo.gl/maps/Lr63kJgk43M2",
+      "hours": "Mon-Sun 7:00-19:00"
+    },
+    {
+      "country": "United States",
+      "city": "San Francisco, CA",
+      "name": "Black Hammer Brewing",
+      "link": "https://blackhammerbrewing.com",
+      "wifi": true,
+      "power": true,
+      "notes": "If you are \"over-coffeed\" you can try this great brewery with lot of craft beers on tap. Very work-friendly (USB ports, staff will even loan out cables for charging). In the evening it gets quite busy.",
+      "address": "544 Bryant St, San Francisco, CA 94107",
+      "map": "https://goo.gl/maps/8VoTSniJ5FC2",
+      "hours": "Mon-Sun 12:00-23:00"
+    },
+    {
+      "country": "United States",
+      "city": "Chicago, IL",
+      "name": "The Perfect Cup",
+      "link": "http://www.perfectcupchicago.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Coffee, tea, and great snacks. Plus, it's close to the Brown \"L\" train line.",
+      "address": "4700 N Damen Ave, Chicago, IL 60625",
+      "map": "https://goo.gl/maps/CVzWt8xiXyG2",
+      "hours": "Mon-Fri 6:30-20:00, Sat-Sun 7:00-20:00"
+    },
+    {
+      "country": "United States",
+      "city": "Baltimore, MD",
+      "name": "The Bun Shop",
+      "link": null,
+      "wifi": true,
+      "power": true,
+      "notes": "Loftlike, late-night cafe for filled buns like piroshki & empanadas, plus Vietnamese coffee. BYOB.",
+      "address": "239 W Read St, Baltimore, MD 21201",
+      "map": "https://goo.gl/maps/yfasgrqVjjJ2",
+      "hours": "7 days 7am-3am"
+    },
+    {
+      "country": "United States",
+      "city": "Boston, MA",
+      "name": "Pavement Coffeehouse",
+      "link": "http://pavementcoffeehouse.com/content/736-commonwealth",
+      "wifi": "open",
+      "power": true,
+      "notes": "Great coffee, pretty busy",
+      "address": "736 Commonwealth Avenue, Boston, MA 02215",
+      "map": "https://goo.gl/maps/H3xzFxvo4nK2",
+      "hours": "Mon-Fri 07:00-21:00, Sat 07:00-20:00, Sun 12:00-21:00",
+      "amenities": {
+        "Coffee": true
+      }
+    },
+    {
+      "country": "United States",
+      "city": "Boston, MA",
+      "name": "Pavement Coffeehouse",
+      "link": "http://www.pavementcoffeehouse.com/content/44-gainsborough",
+      "wifi": "open",
+      "power": true,
+      "notes": "Great coffee, pretty busy. Lots of plugs, good music.",
+      "address": "44 Gainsborough St, Boston, MA 02115",
+      "map": "https://goo.gl/maps/wFZENJE3ppm",
+      "hours": "Mon-Sun 07:00-20:00",
+      "amenities": {
+        "Coffee": true
+      },
+      "images": [
+        {
+          "url": "http://www.speedtest.net/result/5528734206.png",
+          "alt": "Speedtest"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "city": "Cambridge, MA",
+      "name": "Toscanini's",
+      "link": "http://www.tosci.com/",
+      "wifi": "open",
+      "power": true,
+      "notes": "Amazing coffee, tea, ice cream, moderately busy",
+      "address": "1899 Main St, Cambridge, MA 02139",
+      "map": "https://goo.gl/maps/moxJxcmX2bp",
+      "hours": "Mon-Fri 08:00-23:00, Sat-Sun 09:00-23:00",
+      "amenities": {
+        "Coffee": true
+      }
+    },
+    {
+      "country": "United States",
+      "city": "Somerville, MA",
+      "name": "Bloc 11",
+      "link": "http://blocsomerville.com/",
+      "wifi": "paying",
+      "power": true,
+      "notes": "Same good food as Forge and Diesel, back room is nice, moderately busy, outdoor seating. If you have xfinity, good reception for wifi for that. Acid coffee.",
+      "address": "11 bow st. union sq, Somerville, MA",
+      "map": "https://goo.gl/maps/eytUQsvC6sB2",
+      "hours": "Mon-Sun 07:00-20:00",
+      "amenities": {
+        "Coffee": true
+      }
+    },
+    {
+      "country": "United States",
+      "city": "Somerville, MA",
+      "name": "Diesel Cafe",
+      "link": "http://www.diesel-cafe.com/",
+      "wifi": "paying",
+      "power": true,
+      "notes": "Same good food as Bloc 11 and Forge, larger, more industrial, busy but always a space, standing desks at back, lots of resident coders. Acid coffee.",
+      "address": "257 Elm St, Somerville, MA 02144",
+      "map": "https://goo.gl/maps/a8i57bKwvDz",
+      "hours": "Mon-Fri 06:00-23:00, Sat-Sun 07:00-23:00",
+      "amenities": {
+        "Coffee": true
+      },
+      "details": "Notes:\n* Contact [@richlitt](https://twitter.com/richlitt) for wifi password if needed.\n* You get 45m of free wifi per day. More if you know what you're doing ;) (but $14/mo for wifi is worth it if you hack there often)\n* Using IPFS will get you kicked off their network in ~2hr (FYI)."
+    },
+    {
+      "country": "United States",
+      "city": "Somerville, MA",
+      "name": "Forge Baking Company",
+      "link": "http://www.forgebakingco.com/",
+      "wifi": "paying",
+      "power": true,
+      "notes": "Same good food as Bloc 11 and Diesel, busy, bright, not many plugs. Acidic coffee, no vietnamese coffee option.",
+      "address": "626 Somerville Ave, Somerville, MA 02143",
+      "map": "https://goo.gl/maps/gKjnLGtTYE62",
+      "hours": "Mon-Fri 07:00-19:00",
+      "amenities": {
+        "Coffee": true
+      }
+    },
+    {
+      "country": "United States",
+      "city": "Columbia, South Carolina",
+      "name": "Yoghut",
+      "link": "https://yoghut.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Great coffee, acai bowls and bubble tea. Never crowded or noisy either so its good if you enjoy peace and quiet for hacking.",
+      "address": "601 Main St, Columbia, SC 29201",
+      "map": "https://goo.gl/maps/CPWuqG7QcVH2",
+      "hours": "Mon-Sat 9:30AM-11PM, Sun 10:30AM-1PM",
+      "climatization": "❄️/♨️"
+    },
+    {
+      "country": "United States",
+      "city": "Austin, TX",
+      "name": "Houndstooth Coffee",
+      "link": "https://www.houndstoothcoffee.com/",
+      "wifi": true,
+      "power": true,
+      "notes": "Unassuming place with pretty outstanding coffee and the space to get things done.  Plus it's in the Frost Bank Building, the most [evil looking building in Austin](https://www.reddit.com/r/evilbuildings/comments/4cdwap/frost_bank_looks_like_a_giant_evil_owl_staring/)!",
+      "address": "401 CONGRESS AVE STE 100C AUSTIN, TX 78701",
+      "map": "https://goo.gl/maps/irEZayEujm32",
+      "hours": "MON – FRI: 6:30 AM – 7 PM SAT & SUN: 8:00 AM – 5 PM",
+      "climatization": "❄️/♨️"
+    },
+    {
+      "country": "United States",
+      "city": "New York, NY",
+      "name": "Ground Support Cafe",
+      "link": "http://www.groundsupportcafe.com/",
+      "wifi": "open, password on wall",
+      "power": true,
+      "notes": "Great spot in Soho for getting things done and feeling like you belong with the cool soho crowd",
+      "address": "399 W Broadway, New York, NY 10013",
+      "map": "https://goo.gl/maps/ZW3sm9LDkJm",
+      "hours": "Open Weekdays 7am - 8pm Weekends 8am - 8pm",
+      "amenities": {
+        "Coffee": true
+      }
+    },
+    {
+      "country": "United States",
+      "city": "Richmond, VA",
+      "name": "Ironclad Coffee",
+      "link": "https://ironcladcoffee.com/",
+      "wifi": "open, password on wall",
+      "power": true,
+      "notes": "Lots of small and large tables, free fast wifi, plenty of power, and some of the best coffee in Richmond.",
+      "address": "1805 E Grace St, Richmond, VA 23223",
+      "map": "https://goo.gl/maps/eXyASDqE7432",
+      "hours": "Open Monday - Friday, 7:00am - 6:00pm Saturday 8:00am - 6:00pm Closed Sundays",
+      "climatization": "❄️/♨️"
+    },
+    {
+      "country": "United States",
+      "city": "Bellevue, WA",
+      "name": "Bellevue Public Library",
+      "link": null,
+      "wifi": "open",
+      "power": true,
+      "notes": "Free to all, a lot of space, 3 floors, free parking lot.",
+      "address": "1111 110th Ave NE, Bellevue, WA 98004",
+      "map": "https://goo.gl/maps/MECUJ6BM2JG2",
+      "hours": "Mon-Thu 9:00-21:00, Fri-Sat 10:00-18:00, Sun 12:00-20:00",
+      "amenities": {
+        "Coffee": true
+      }
+    },
+    {
+      "country": "United States",
+      "city": "Seattle, WA",
+      "name": "Seattle Public Library",
+      "link": null,
+      "wifi": "1gbit",
+      "power": true,
+      "notes": "Free to all, lots of space, must be quiet though.",
+      "address": "1000 4th Ave, Seattle, WA 98104",
+      "map": "https://goo.gl/maps/St7B69HGUKE2",
+      "hours": "Mon-Thu 10:00-20:00, Fri-Sat 10:00-18:00, Sun 12:00-18:00",
+      "amenities": {
+        "Coffee": true
+      }
+    },
+    {
+      "country": "United States",
+      "city": "Seattle, WA",
+      "name": "Zeitgeist",
+      "link": "http://zeitgeistcoffee.com/",
+      "wifi": "open",
+      "power": true,
+      "notes": "Nice coffee shop, great espresso, moderately busy.",
+      "address": "171 S Jackson St, Seattle, WA 98104",
+      "map": "https://goo.gl/maps/SBzQwwPcdQ62",
+      "hours": "Mon-Fri 6:00-19:00, Sat 7:00-19:00, Sun 8:00-20:00",
+      "amenities": {
+        "Coffee": true
+      }
+    },
+    {
+      "country": "United States",
+      "city": "Seattle, WA",
+      "name": "Ada's Technical Books",
+      "link": null,
+      "wifi": "ask",
+      "power": true,
+      "notes": "Tasty coffee and great food, free wifi and places, but also has paid day passes for private space.",
+      "address": "425 15th Ave E, Seattle, WA 98112",
+      "map": "https://goo.gl/maps/2RFTNQaXynm",
+      "hours": "Mon-Sun 8:00-22:00",
+      "amenities": {
+        "Coffee": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "awesome-hacking-locations",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "readme": "node scripts/build-readme.mjs",
+    "check": "node scripts/build-readme.mjs --check",
+    "site": "node scripts/build-site.mjs",
+    "build": "npm run readme && npm run site"
+  }
+}
