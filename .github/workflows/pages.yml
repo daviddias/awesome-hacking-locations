@@ -21,11 +21,6 @@ jobs:
         run: npm run validate
       - name: Build site
         run: npm run site
-      - name: Upload site
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: dist
 
   readme:
     needs: build
@@ -33,42 +28,66 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      site: ${{ steps.upload.outcome == 'success' }}
     concurrency:
       group: update-readme
       cancel-in-progress: false
     steps:
       # Use the latest master so a queued run never commits an older README.
-      - uses: actions/checkout@v7
+      - id: checkout
+        uses: actions/checkout@v7
         with:
           ref: master
-      - uses: actions/setup-node@v7
+      - id: node
+        uses: actions/setup-node@v7
         with:
           node-version: 22
       # Pushes made with GITHUB_TOKEN do not trigger another workflow run.
-      - name: Regenerate README and commit if it changed
+      - name: Geocode new spots, regenerate README and commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
+            # Geocoding is best effort: keep whatever was found and carry on.
+            if ! timeout 360 node scripts/geocode.mjs --budget 300 --cache "$RUNNER_TEMP/geocode.json"; then
+              echo "::warning::Some spots could not be geocoded. They will be retried on the next run."
+            fi
             npm run readme
-            if git diff --quiet -- README.md; then
-              echo "README.md is already up to date."
+            if git diff --quiet -- README.md data/catalog.json; then
+              echo "README.md and data/catalog.json are already up to date."
               exit 0
             fi
-            git add README.md
-            git commit -m "Regenerate README from data/catalog.json"
+            message="Regenerate README from data/catalog.json"
+            if ! git diff --quiet -- data/catalog.json; then
+              message="Add coordinates for new spots and regenerate README"
+            fi
+            git add README.md data/catalog.json
+            git commit -m "$message"
             if git push origin HEAD:master; then
               exit 0
             fi
             echo "Push attempt $attempt failed; retrying from the latest master."
+            if [ "$attempt" = 3 ]; then exit 1; fi
             git fetch origin master
             git reset --hard origin/master
           done
-          exit 1
+      # Build the deployed site here so it includes the new coordinates.
+      - name: Build site
+        id: site
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.node.outcome == 'success' }}
+        run: npm run site
+      - name: Upload site
+        id: upload
+        if: ${{ !cancelled() && steps.site.outcome == 'success' }}
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
 
   deploy:
-    needs: build
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs: readme
+    # Deploy even when committing the README or coordinates failed.
+    if: ${{ !cancelled() && needs.readme.outputs.site == 'true' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write

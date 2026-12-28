@@ -11,6 +11,8 @@ const catalog = loadCatalog();
 const flags = new Map(catalog.countries.map((c) => [c.name, c.flag]));
 const cache = new Map();
 let last = 0;
+const budgetArg = process.argv.indexOf('--budget');
+const deadline = budgetArg > 0 ? Date.now() + Number(process.argv[budgetArg + 1]) * 1000 : Infinity;
 
 const countryCode = (name) => {
   const letters = [...(flags.get(name) ?? '')].map((ch) => ch.codePointAt(0) - 0x1f1e6);
@@ -24,10 +26,14 @@ const fold = (s) => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLo
 async function search(params) {
   const qs = new URLSearchParams({ format: 'jsonv2', addressdetails: '1', limit: '5', ...params }).toString();
   if (cache.has(qs)) return cache.get(qs);
+  if (Date.now() > deadline) throw new Error('ran out of time');
   const wait = last + 1100 - Date.now();
   if (wait > 0) await new Promise((r) => setTimeout(r, wait));
   last = Date.now();
-  const res = await fetch(`https://nominatim.openstreetmap.org/search?${qs}`, { headers: { 'User-Agent': USER_AGENT } });
+  const res = await fetch(`https://nominatim.openstreetmap.org/search?${qs}`, {
+    headers: { 'User-Agent': USER_AGENT },
+    signal: AbortSignal.timeout(15000),
+  });
   if (!res.ok) throw new Error(`Nominatim returned ${res.status}`);
   const results = await res.json();
   cache.set(qs, results);
@@ -113,33 +119,45 @@ function withCoordinates(place, coordinates) {
   return Object.fromEntries(entries);
 }
 
+// An optional cache file lets a rerun reuse earlier lookups.
+const cacheArg = process.argv.indexOf('--cache');
+const cachePath = cacheArg > 0 ? process.argv[cacheArg + 1] : null;
+const known = cachePath && fs.existsSync(cachePath) ? JSON.parse(fs.readFileSync(cachePath, 'utf8')) : {};
+
 let added = 0;
-for (const [i, loc] of catalog.locations.entries()) {
-  let next = loc;
-  if (!loc.coordinates) {
-    const found = await locate(loc, loc);
-    if (found) {
-      const { hit, ...coordinates } = found;
-      next = withCoordinates(loc, coordinates);
-      added++;
-      console.log(`${loc.name} (${loc.city}) -> ${hit}`);
-    } else console.warn(`${loc.name} (${loc.city}): could not find the city`);
-  }
-  if (next.branches) {
-    const branches = [];
-    for (const b of next.branches) {
-      const found = !b.coordinates && b.address ? await locate(b, loc) : null;
-      if (found) {
-        const { hit, ...coordinates } = found;
-        branches.push(withCoordinates(b, coordinates));
-        added++;
-        console.log(`${loc.name} branch -> ${hit}`);
-      } else branches.push(b);
+let failed = false;
+
+async function fill(place, loc) {
+  const key = JSON.stringify([loc.country, loc.city, loc.name, place.address ?? '']);
+  let coordinates = known[key];
+  if (!coordinates) {
+    const found = await locate(place, loc);
+    if (!found) {
+      console.warn(`${loc.name} (${loc.city}): could not find the city`);
+      return place;
     }
-    next.branches = branches;
+    const { hit, ...rest } = found;
+    coordinates = known[key] = rest;
+    console.log(`${loc.name} (${loc.city}) -> ${hit}`);
   }
-  catalog.locations[i] = next;
+  added++;
+  return withCoordinates(place, coordinates);
 }
 
+try {
+  for (const [i, loc] of catalog.locations.entries()) {
+    if (!loc.coordinates) catalog.locations[i] = await fill(loc, loc);
+    const branches = catalog.locations[i].branches ?? [];
+    for (const [j, b] of branches.entries()) {
+      if (!b.coordinates && b.address) branches[j] = await fill(b, loc);
+    }
+  }
+} catch (error) {
+  failed = true;
+  console.error(`Geocoding stopped: ${error.message}`);
+}
+
+if (cachePath) fs.writeFileSync(cachePath, JSON.stringify(known));
 if (added) fs.writeFileSync(catalogPath, `${JSON.stringify(catalog, null, 2)}\n`);
 console.log(`Added ${added} coordinates.`);
+if (failed) process.exitCode = 1;

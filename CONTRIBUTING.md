@@ -52,7 +52,7 @@ Add a new object to the `locations` array, or edit an existing one.
 
 URLs must start with `http://` or `https://`.
 
-If you don't know the coordinates, leave them out or run `npm run geocode`, which looks up every spot that has none from its address, or from its city as an approximate fallback.
+You can leave `coordinates` out. After your pull request is merged, GitHub Actions looks up any spot that has none from its address, or from its city as an approximate fallback, and saves the result in `data/catalog.json`. To do this yourself, run `npm run geocode`.
 
 New countries and cities are picked up automatically from your location. The `countries` array holds each country's flag, the order of its cities, optional `region` groupings, and `notes` about a country or city. If you add the first spot to a city whose notes say it has no spots, update or remove those notes.
 
