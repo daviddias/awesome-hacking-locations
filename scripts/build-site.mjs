@@ -46,5 +46,4 @@ const data = {
 fs.rmSync(out, { recursive: true, force: true });
 fs.cpSync(path.join(root, 'site'), out, { recursive: true });
 fs.writeFileSync(path.join(out, 'catalog.js'), `window.CATALOG = ${JSON.stringify(data)};\n`);
-fs.writeFileSync(path.join(out, '.nojekyll'), '');
 console.log(`Built dist/ with ${catalog.locations.length} locations.`);
