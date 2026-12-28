@@ -106,6 +106,9 @@
         },
         {
           "name": "Paris"
+        },
+        {
+          "name": "Strasbourg"
         }
       ]
     },
@@ -698,24 +701,6 @@
     {
       "country": "France",
       "city": "Paris",
-      "name": "After Place Louvre",
-      "link": "http://www.anticafe.eu/louvre",
-      "wifi": true,
-      "power": true,
-      "notes": "You pay 5 euros per hour and everything on the menu is free.",
-      "address": "10 Rue Richelieu, 75001 Paris",
-      "map": "https://goo.gl/maps/RAFpjLLeSPJ2",
-      "hours": "Mon-Fri 9:00-22:30, Sat-Sun 10:00-21.30",
-      "images": [
-        {
-          "url": "http://www.speedtest.net/result/4986816433.png",
-          "alt": ""
-        }
-      ]
-    },
-    {
-      "country": "France",
-      "city": "Paris",
       "name": "Bibliothèque Sainte-Geneviève",
       "link": "http://www-bsg.univ-paris1.fr",
       "wifi": true,
@@ -724,6 +709,18 @@
       "address": "10 place du Panthéon (Rue Valette) 75005 Paris",
       "map": "https://goo.gl/maps/UpYmgQVLzML2",
       "hours": "Mon–Sat 10:00 AM–10:00 PM"
+    },
+    {
+      "country": "France",
+      "city": "Strasbourg",
+      "name": "Anticafé Strasbourg",
+      "link": "https://anticafe.eu/en/strasbourg",
+      "wifi": true,
+      "power": true,
+      "notes": "Coffee-coworking space near Place Kléber, run as CoworKing Café by Anticafé. Pay €6 per hour, capped at €29 per day, with drinks, snacks, fibre wifi, and sockets at every seat included. No membership required.",
+      "address": "1 rue de la Division Leclerc, 67000 Strasbourg",
+      "map": "https://www.google.com/maps/search/?api=1&query=Anticaf%C3%A9%20Strasbourg%2C%201%20rue%20de%20la%20Division%20Leclerc%2C%2067000%20Strasbourg",
+      "hours": "Mon-Fri 9:00-20:00, Sat-Sun 10:00-20:00"
     },
     {
       "country": "Germany",
