@@ -2,7 +2,7 @@
 
 > List of Awesome Hacking Locations, organised by Country and City, listing if it features power and wifi. Inspired by the [awesome lists](https://github.com/sindresorhus/awesome) thing.
 
-Browse and search every spot on the [website](https://daviddias.github.io/awesome-hacking-locations/).
+Browse and search every spot on the [website](https://hackplaces.com/).
 
 ## Contents
 
