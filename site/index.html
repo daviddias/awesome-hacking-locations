@@ -7,6 +7,8 @@
     <title>Awesome Hacking Locations</title>
     <meta name="description" content="Find places to code around the world, with wifi and power details." />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e2552d'/><path d='M9 11l5 5-5 5M16 21h7' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+    <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="vendor/leaflet/MarkerCluster.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -100,6 +102,13 @@
             </div>
           </div>
         </div>
+        <div class="map-panel" id="map-panel" hidden>
+          <div class="map-frame">
+            <div id="map" role="region" aria-label="Map of the matching spots"></div>
+            <button type="button" class="map-fit" id="map-fit"><svg class="i" aria-hidden="true"><use href="#i-globe" /></svg>Fit spots</button>
+          </div>
+          <p class="map-legend" id="map-legend"></p>
+        </div>
         <div id="list"></div>
       </section>
     </main>
@@ -119,6 +128,8 @@
     </footer>
 
     <noscript><p class="wrap">This site needs JavaScript. The full list is also in the README on GitHub.</p></noscript>
+    <script src="vendor/leaflet/leaflet.js"></script>
+    <script src="vendor/leaflet/leaflet.markercluster.js"></script>
     <script src="catalog.js"></script>
     <script src="app.js"></script>
   </body>

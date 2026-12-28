@@ -29,6 +29,12 @@ function checkPlace(place, where, errors) {
     if (place[key] !== undefined && typeof place[key] !== 'string') errors.push(`${where}: "${key}" must be a string`);
   }
   if (place.map != null && !isUrl(place.map)) errors.push(`${where}: "map" must be an http(s) URL or null`);
+  if (place.coordinates !== undefined) {
+    const { lat, lng, approximate } = place.coordinates ?? {};
+    const inRange = (v, max) => Number.isFinite(v) && Math.abs(v) <= max;
+    if (!inRange(lat, 90) || !inRange(lng, 180)) errors.push(`${where}: "coordinates" needs a valid "lat" and "lng"`);
+    if (approximate !== undefined && typeof approximate !== 'boolean') errors.push(`${where}: "coordinates.approximate" must be true or false`);
+  }
   for (const [name, value] of Object.entries(place.amenities ?? {})) {
     if (!isFeature(value)) errors.push(`${where}: amenity "${name}" must be true, false, null or a string`);
   }
