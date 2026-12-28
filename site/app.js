@@ -98,7 +98,7 @@
       links.push(ext(url, `${icon(speed ? 'gauge' : 'link')}${all.length > 1 ? `${label} ${i + 1}` : label}`));
     });
     const branches = (loc.branches ?? []).map((b) => `<div class="branch">${features(b)}${meta(b)}</div>`).join('');
-    return `<article class="card">
+    return `<article class="card" id="spot-${loc.index}">
       <div class="card-body">
         <div class="card-top">
           <span class="mono" style="--h:${hue(loc.name)}" aria-hidden="true">${esc(initial)}</span>
@@ -127,7 +127,8 @@
       country.total += city.locations.length;
       if (city.locations.length) allCities.push(city);
       for (const loc of city.locations) {
-        total++;
+        loc.index = total++;
+        loc.cityRef = city;
         loc.search = fold(
           [loc.name, loc.notes, loc.details, loc.address, country.name, city.name, city.region,
             ...(loc.branches ?? []).map((b) => b.address)].join(' '),
@@ -212,6 +213,110 @@
     }
   }
 
+  const renderMap = (() => {
+    const L = window.L;
+    if (!L?.markerClusterGroup) return () => {};
+    const panel = $('map-panel');
+    const touch = matchMedia('(pointer: coarse)').matches;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const pin = (approximate) =>
+      L.divIcon({ className: `pin${approximate ? ' approx' : ''}`, html: '<span></span>', iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -10] });
+    const pins = { exact: pin(false), approx: pin(true) };
+    const markers = new Map();
+    let map, cluster, bounds, key = '';
+
+    function popup(loc, place) {
+      const approx = place.coordinates.approximate;
+      const where = approx
+        ? `<p class="popup-approx">Approximate location: shown at ${esc(loc.city)}</p>`
+        : place.address ? `<p>${esc(place.address)}</p>` : '';
+      const action = `<button type="button" class="popup-action">${state.view === 'cities' ? `See spots in ${esc(loc.city)}` : 'View details'}</button>`;
+      return `<div class="popup"><strong>${esc(loc.name)}</strong><p class="where">${esc(loc.city)}, ${esc(loc.country)}</p>${where}${features({ wifi: place.wifi, power: place.power })}${action}</div>`;
+    }
+
+    function markersFor(loc) {
+      if (!markers.has(loc)) {
+        markers.set(loc, [loc, ...(loc.branches ?? [])].filter((p) => p.coordinates).map((p) => {
+          const { lat, lng, approximate } = p.coordinates;
+          const label = approximate ? `${loc.name} (approximate location)` : loc.name;
+          const marker = L.marker([lat, lng], { icon: approximate ? pins.approx : pins.exact, title: label, alt: label })
+            .bindPopup(() => popup(loc, p), { maxWidth: 240, minWidth: 180, autoPanPadding: [12, 12] });
+          marker.on('popupopen', (e) => {
+            e.popup.getElement().querySelector('.popup-action').addEventListener('click', () => {
+              if (state.view === 'cities') return go(loc.cityRef.country.id, loc.cityRef.id);
+              marker.closePopup();
+              const target = $(`spot-${loc.index}`);
+              target.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
+              target.classList.remove('flash');
+              void target.offsetWidth;
+              target.classList.add('flash');
+            });
+          });
+          return marker;
+        }));
+      }
+      return markers.get(loc);
+    }
+
+    function fit(animate) {
+      if (!bounds) return;
+      map.invalidateSize();
+      const pad = map.getSize().x < 500 ? 22 : 36;
+      map.fitBounds(bounds, { padding: [pad, pad], maxZoom: 14, animate: animate && !still });
+    }
+
+    function init() {
+      map = L.map('map', { scrollWheelZoom: false, dragging: !touch, zoomSnap: 0.25, minZoom: 0, worldCopyJump: true });
+      map.attributionControl.setPrefix(false);
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors',
+      }).addTo(map);
+      cluster = L.markerClusterGroup({
+        maxClusterRadius: 42,
+        showCoverageOnHover: false,
+        animate: !still,
+        iconCreateFunction: (c) => {
+          const n = c.getChildCount();
+          const size = n < 10 ? 30 : n < 30 ? 36 : 42;
+          return L.divIcon({ className: 'cluster', html: `<span>${n}</span>`, iconSize: [size, size] });
+        },
+      }).addTo(map);
+      // Leave page scrolling alone until someone interacts with the map.
+      map.on('click focus', () => (touch ? map.dragging.enable() : map.scrollWheelZoom.enable()));
+      map.on('mouseout blur', () => map.scrollWheelZoom.disable());
+      document.addEventListener('touchstart', (e) => {
+        if (touch && !panel.contains(e.target)) map.dragging.disable();
+      }, { passive: true });
+      $('map-fit').addEventListener('click', () => fit(true));
+      new ResizeObserver(() => map.invalidateSize()).observe($('map'));
+    }
+
+    return (locs) => {
+      const mapped = locs.filter((l) => l.coordinates);
+      panel.hidden = !mapped.length;
+      if (!mapped.length) return;
+      const next = mapped.map((l) => l.index).join(',');
+      map?.closePopup();
+      if (next === key) return;
+      key = next;
+      const first = !map;
+      if (first) init();
+      const layers = mapped.flatMap(markersFor);
+      bounds = L.latLngBounds(layers.map((m) => m.getLatLng()));
+      cluster.clearLayers();
+      fit(!first);
+      cluster.addLayers(layers);
+
+      const approx = mapped.filter((l) => l.coordinates.approximate).length;
+      const missing = locs.length - mapped.length;
+      $('map-legend').innerHTML =
+        '<span><i class="swatch"></i>Exact location</span>' +
+        (approx ? `<span><i class="swatch approx"></i>Approximate, city-level (${approx})</span>` : '') +
+        (missing ? `<span>${plural(missing, 'spot')} not on the map yet</span>` : '');
+    };
+  })();
+
   const note = (text) => (text ? `<div class="area-note">${markdown(text)}</div>` : '');
 
   function render() {
@@ -238,6 +343,7 @@
       if (cities.length || (!filtering && active && country.notes)) groups.push({ country, cities });
     }
 
+    const matching = groups.flatMap((g) => g.cities.flatMap((c) => c.locs));
     let html;
     if (state.view === 'cities') {
       const tiles = groups.flatMap(({ country, cities }) =>
@@ -250,7 +356,7 @@
       );
       html = tiles.length ? `${active ? note(active.notes) : ''}<div class="tiles">${tiles.join('')}</div>` : '';
     } else if (!activeCity) {
-      const locs = groups.flatMap((g) => g.cities.flatMap((c) => c.locs));
+      const locs = matching;
       const notes = active
         ? note(active.notes) +
           groups
@@ -261,7 +367,7 @@
         : '';
       html = notes + (locs.length ? `<div class="grid">${locs.map(card).join('')}</div>` : '');
     } else {
-      const locs = activeCity.locations.filter(matches);
+      const locs = matching;
       html = (locs.length || !filtering ? note(activeCity.notes) : '') + (locs.length ? `<div class="grid">${locs.map(card).join('')}</div>` : '');
     }
 
@@ -287,6 +393,7 @@
     for (const b of document.querySelectorAll('.views [data-view]')) b.setAttribute('aria-pressed', String(b.dataset.view === state.view));
     document.title = active ? `${(activeCity ?? active).name} · ${catalog.title}` : catalog.title;
 
+    renderMap(matching);
     renderChips(active, filtering);
     renderNav(active);
     for (const notes of $('list').querySelectorAll('.notes.clamped')) {

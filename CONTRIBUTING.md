@@ -41,6 +41,7 @@ Add a new object to the `locations` array, or edit an existing one.
 | `notes` | yes | A short, personal review of the spot. Markdown links and lists work. |
 | `address` | no | Street address. |
 | `map` | no | Map URL for the address. |
+| `coordinates` | no | Position on the website map, for example `{ "lat": 48.20943, "lng": 16.35613 }`. Add `"approximate": true` when it only marks the city. Not shown in the README. |
 | `hours` | no | Opening hours. |
 | `climatization` | no | `true`, `false`, `null`, or a description such as `"❄️/♨️"`. |
 | `amenities` | no | Extra features, for example `{ "Coffee": true }`. |
@@ -51,6 +52,8 @@ Add a new object to the `locations` array, or edit an existing one.
 
 URLs must start with `http://` or `https://`.
 
+If you don't know the coordinates, leave them out or run `npm run geocode`, which looks up every spot that has none from its address, or from its city as an approximate fallback.
+
 New countries and cities are picked up automatically from your location. The `countries` array holds each country's flag, the order of its cities, optional `region` groupings, and `notes` about a country or city. If you add the first spot to a city whose notes say it has no spots, update or remove those notes.
 
 ## README and website updates
@@ -59,7 +62,7 @@ You only need to edit `data/catalog.json`. Leave `README.md` alone: GitHub Actio
 
 A check on every pull request confirms that the catalog is valid and that the README can be generated from it.
 
-If you have Node.js installed, you can run the same check locally with `npm run validate`. To preview the website, run `npm run site` and open `dist/index.html`.
+If you have Node.js installed, you can run the same check locally with `npm run validate`. To preview the website, run `npm run site` and serve `dist/` with a local web server, for example `python3 -m http.server -d dist 8000`, then open http://localhost:8000. The map tiles need the site to be served this way.
 
 Q: How can you provide a good contribution?
 
