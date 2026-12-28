@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Awesome Hacking Locations</title>
+    <meta name="description" content="Find places to code around the world, with wifi and power details." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <div class="topline">
+          <h1><a href="./" id="home">Awesome Hacking Locations</a></h1>
+          <a class="repo" id="repo" href="#">GitHub</a>
+        </div>
+        <p id="tagline" class="tagline"></p>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <form class="wrap controls" id="filters" role="search">
+        <label class="search">
+          <span class="sr-only">Search</span>
+          <input id="q" type="search" placeholder="Search spots, cities, countries…" autocomplete="off" />
+        </label>
+        <div class="pickers">
+          <label>
+            <span class="sr-only">Country</span>
+            <select id="country"></select>
+          </label>
+          <label>
+            <span class="sr-only">City</span>
+            <select id="city"></select>
+          </label>
+        </div>
+        <div class="toggles">
+          <label class="toggle"><input type="checkbox" id="wifi" /><span>📶 Wifi</span></label>
+          <label class="toggle"><input type="checkbox" id="power" /><span>🔌 Power</span></label>
+          <button type="button" id="reset" class="reset" hidden>Clear</button>
+        </div>
+      </form>
+    </div>
+
+    <main class="wrap layout">
+      <nav class="sidebar" aria-label="Countries and cities" id="sidebar"></nav>
+      <section class="results">
+        <p class="count" id="count" aria-live="polite"></p>
+        <div id="list"></div>
+      </section>
+    </main>
+
+    <footer class="wrap footer">
+      <div id="sections" class="sections"></div>
+      <section class="contribute">
+        <h2>Contribute</h2>
+        <div id="contribute"></div>
+      </section>
+    </footer>
+
+    <noscript><p class="wrap">This site needs JavaScript. The full list is also in the README on GitHub.</p></noscript>
+    <script src="catalog.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
