@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { groupCatalog, isAvailable, loadCatalog, root } from './catalog.mjs';
@@ -46,4 +47,22 @@ const data = {
 fs.rmSync(out, { recursive: true, force: true });
 fs.cpSync(path.join(root, 'site'), out, { recursive: true });
 fs.writeFileSync(path.join(out, 'catalog.js'), `window.CATALOG = ${JSON.stringify(data)};\n`);
+// Precache every built file for offline use. The version changes with any file, so each deploy replaces the old cache.
+const swPath = path.join(out, 'sw.js');
+const assets = fs
+  .readdirSync(out, { recursive: true, withFileTypes: true })
+  .filter((entry) => entry.isFile())
+  .map((entry) => path.relative(out, path.join(entry.parentPath, entry.name)).split(path.sep).join('/'))
+  .filter((file) => file !== 'sw.js' && !/(^|\/)LICENSE/.test(file))
+  .sort();
+const hash = crypto.createHash('sha256');
+for (const file of assets) hash.update(file).update(fs.readFileSync(path.join(out, file)));
+fs.writeFileSync(
+  swPath,
+  fs
+    .readFileSync(swPath, 'utf8')
+    .replace('__VERSION__', hash.digest('hex').slice(0, 12))
+    .replace("['__ASSETS__']", JSON.stringify(assets)),
+);
+
 console.log(`Built dist/ with ${catalog.locations.length} locations.`);
