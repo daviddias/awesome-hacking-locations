@@ -53,17 +53,13 @@ URLs must start with `http://` or `https://`.
 
 New countries and cities are picked up automatically from your location. The `countries` array holds each country's flag, the order of its cities, optional `region` groupings, and `notes` about a country or city. If you add the first spot to a city whose notes say it has no spots, update or remove those notes.
 
-## Regenerate the README
+## README and website updates
 
-Run this from the repository root with Node.js installed, then commit both files:
+You only need to edit `data/catalog.json`. Leave `README.md` alone: GitHub Actions regenerates it automatically after your pull request is merged into `master`, and then updates the website.
 
-```sh
-npm run readme
-```
+A check on every pull request confirms that the catalog is valid and that the README can be generated from it.
 
-To preview the website locally, run `npm run site` and open `dist/index.html`.
-
-A check on every pull request confirms that `README.md` matches `data/catalog.json`.
+If you have Node.js installed, you can run the same check locally with `npm run validate`. To preview the website, run `npm run site` and open `dist/index.html`.
 
 Q: How can you provide a good contribution?
 
@@ -71,5 +67,4 @@ Q: How can you provide a good contribution?
 2. Submit a new location:
    - Detail the spot information. Make it personal, adding a small review of the spot
    - Add information about existing Wi-Fi, climatization
-3. Regenerate the README with `npm run readme`.
-4. Open a Pull Request
+3. Open a Pull Request

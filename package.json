@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "readme": "node scripts/build-readme.mjs",
+    "validate": "node scripts/build-readme.mjs --dry-run",
     "check": "node scripts/build-readme.mjs --check",
     "site": "node scripts/build-site.mjs",
     "build": "npm run readme && npm run site"

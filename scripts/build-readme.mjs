@@ -128,7 +128,9 @@ function render(catalog) {
 
 const output = render(loadCatalog());
 
-if (process.argv.includes('--check')) {
+if (process.argv.includes('--dry-run')) {
+  console.log('data/catalog.json is valid and README.md can be generated.');
+} else if (process.argv.includes('--check')) {
   const current = fs.existsSync(readmePath) ? fs.readFileSync(readmePath, 'utf8') : '';
   if (current !== output) {
     console.error('README.md is out of date with data/catalog.json. Run `npm run readme` and commit the result.');
