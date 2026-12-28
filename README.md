@@ -27,6 +27,7 @@ Browse and search every spot on the [website](https://hackplaces.com/).
   - [Lille](#lille)
   - [Nice](#nice)
   - [Paris](#paris)
+  - [Strasbourg](#strasbourg)
 - [Germany 🇩🇪](#germany-)
   - [Berlin](#berlin)
   - [Dresden](#dresden)
@@ -363,18 +364,6 @@ Webpage: http://www.tripadvisor.com/Restaurant_Review-g187147-d1171207-Reviews-L
 | --- | --- | --- | --- |
 | ✔ | ✘ | [7 Rue des Trois Frères, 75018 Paris](https://goo.gl/maps/EPuXWaLcKa22) | |
 
-#### After Place Louvre
-
-> You pay 5 euros per hour and everything on the menu is free.
-
-Webpage: http://www.anticafe.eu/louvre
-
-| Wifi | Power | Address | Open Hours |
-| --- | --- | --- | --- |
-| ✔ | ✔ | [10 Rue Richelieu, 75001 Paris](https://goo.gl/maps/RAFpjLLeSPJ2) | Mon-Fri 9:00-22:30, Sat-Sun 10:00-21.30 |
-
-![](http://www.speedtest.net/result/4986816433.png)
-
 #### Bibliothèque Sainte-Geneviève
 
 > After a rather quick and free registration process, you get a fancy card and get to come back and enjoy this library's ambience.
@@ -384,6 +373,18 @@ Webpage: http://www-bsg.univ-paris1.fr
 | Wifi | Power | Address | Open Hours |
 | --- | --- | --- | --- |
 | ✔ | ✔ | [10 place du Panthéon (Rue Valette) 75005 Paris](https://goo.gl/maps/UpYmgQVLzML2) | Mon–Sat 10:00 AM–10:00 PM |
+
+### Strasbourg
+
+#### Anticafé Strasbourg
+
+> Coffee-coworking space near Place Kléber, run as CoworKing Café by Anticafé. Pay €6 per hour, capped at €29 per day, with drinks, snacks, fibre wifi, and sockets at every seat included. No membership required.
+
+Webpage: https://anticafe.eu/en/strasbourg
+
+| Wifi | Power | Address | Open Hours |
+| --- | --- | --- | --- |
+| ✔ | ✔ | [1 rue de la Division Leclerc, 67000 Strasbourg](https://www.google.com/maps/search/?api=1&query=Anticaf%C3%A9%20Strasbourg%2C%201%20rue%20de%20la%20Division%20Leclerc%2C%2067000%20Strasbourg) | Mon-Fri 9:00-20:00, Sat-Sun 10:00-20:00 |
 
 ## Germany 🇩🇪
 
@@ -761,13 +762,15 @@ Webpage: http://ilovenicolau.com
 
 Wifi pw: `ilovenicolau`
 
-#### Choupana Café
+#### Choupana Caffé
 
-Webpage: http://4sq.com/XuO7me
+> Spacious brunch café near Saldanha, popular with people working on laptops. Gets busy at lunch, and some visitors report unreliable wifi.
+
+Webpage: https://choupanacaffe.eatbu.com/
 
 | Wifi | Power | Address | Open Hours |
 | --- | --- | --- | --- |
-| ✔ | ? | [Avenida da República, 25 A – Saldanha](https://goo.gl/maps/WLA3JDrVkY12) | Sun-Sat 7:00 - 20:00 |
+| ✔ | ✔ | [Av. da República 25A, 1050-186 Lisboa](https://www.google.com/maps/search/?api=1&query=Choupana%20Caff%C3%A9%2C%20Av.%20da%20Rep%C3%BAblica%2025A%2C%201050-186%20Lisboa) | Daily 7:00-20:00 |
 
 #### Confeitaria Lisboa
 
@@ -836,6 +839,46 @@ Webpage: http://tartine.pt/
 | ✔ | ✔ | ❄️/♨️ | [R. Serpa Pinto 15A, 1200-026 Lisboa](https://goo.gl/maps/NNnXK6LkzFJ2) | |
 
 ![](http://beta.speedtest.net/result/6628785269.png)
+
+#### Biblioteca de São Lázaro
+
+> Lisbon's oldest public library, opened in 1883, with a historic reading room. Free to use. It is small, and visitors mention noise from the kindergarten next door at times.
+
+Webpage: https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-de-sao-lazaro/
+
+| Wifi | Power | Address | Open Hours |
+| --- | --- | --- | --- |
+| ✔ | ✔ | [Rua do Saco 1, 1150-283 Lisboa](https://www.google.com/maps/search/?api=1&query=Biblioteca%20de%20S%C3%A3o%20L%C3%A1zaro%2C%20Rua%20do%20Saco%201%2C%201150-283%20Lisboa) | Mon-Sat 11:00-13:00 and 14:00-19:00. Last Wednesday of the month 14:00-19:00. Closed Sundays and public holidays. |
+
+#### Biblioteca Palácio Galveias
+
+> Public library in a 17th-century palace at Campo Pequeno, renovated between 2015 and 2017. Free to use, and some reading rooms stay open until midnight.
+
+Webpage: https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-palacio-galveias/
+
+| Wifi | Power | Address | Open Hours |
+| --- | --- | --- | --- |
+| ✔ | ✔ | [Campo Pequeno, 1049-064 Lisboa](https://www.google.com/maps/search/?api=1&query=Biblioteca%20Pal%C3%A1cio%20Galveias%2C%20Campo%20Pequeno%2C%201049-064%20Lisboa) | Mon-Sat 10:00-24:00. From 20:00 only the José Saramago room and reading rooms 1-3 are open, without staff service. Last Wednesday of the month opens at 15:00. Closed Sundays and public holidays. |
+
+#### Biblioteca de Arte Gulbenkian
+
+> Art library and archives of the Calouste Gulbenkian Foundation, on the lower floor of the museum building. The reading room is reserved for consulting the library and archive collections.
+
+Webpage: https://gulbenkian.pt/biblioteca-arte/en/
+
+| Wifi | Power | Address | Open Hours |
+| --- | --- | --- | --- |
+| ✔ | ? | [Av. de Berna 45A, 1067-001 Lisboa](https://www.google.com/maps/search/?api=1&query=Biblioteca%20de%20Arte%20Gulbenkian%2C%20Av.%20de%20Berna%2045A%2C%201067-001%20Lisboa) | Mon-Fri 10:00-19:00. 15 July-15 September 10:00-17:30. Closed weekends and public holidays. |
+
+Requires a free user card, which can be issued on site at the reference desk (10:00-17:30). Entry to the reading room also requires a document request and an available seat.
+
+#### Picoas Plaza
+
+> Small shopping and office complex near Picoas metro, with a central square surrounded by cafés and restaurants.
+
+| Wifi | Power | Address | Open Hours |
+| --- | --- | --- | --- |
+| ? | ? | [Rua Tomás Ribeiro 65, 1050-227 Lisboa](https://www.google.com/maps/search/?api=1&query=Picoas%20Plaza%2C%20Rua%20Tom%C3%A1s%20Ribeiro%2065%2C%201050-227%20Lisboa) | Mon-Sat 10:00-20:00. Closed Sundays. |
 
 ### Porto
 
