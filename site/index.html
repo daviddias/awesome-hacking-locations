@@ -3,28 +3,69 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1c1917" />
     <title>Awesome Hacking Locations</title>
     <meta name="description" content="Find places to code around the world, with wifi and power details." />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e2552d'/><path d='M9 11l5 5-5 5M16 21h7' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <svg width="0" height="0" class="sprite" aria-hidden="true">
+      <defs>
+        <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.8 12.5a9.3 9.3 0 0 1 12.4 0M9 16a4.6 4.6 0 0 1 6 0" /><circle cx="12" cy="19.2" r="1" fill="currentColor" /></symbol>
+        <symbol id="i-power" viewBox="0 0 24 24"><path d="M9 2.5v5M15 2.5v5M6 7.5h12v3.5a6 6 0 0 1-12 0zM12 17v4.5" /></symbol>
+        <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.5 2" /></symbol>
+        <symbol id="i-link" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></symbol>
+        <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 18a9 9 0 1 1 16 0M12 14l4-5" /></symbol>
+        <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M3.8 16.8l16.4-9.6" /></symbol>
+        <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 2.5v2.5M12 2.5v2.5" /></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" /></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" /></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" /></symbol>
+        <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5" /><rect x="13" y="4" width="7" height="7" rx="1.5" /><rect x="4" y="13" width="7" height="7" rx="1.5" /><rect x="13" y="13" width="7" height="7" rx="1.5" /></symbol>
+        <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /></symbol>
+        <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.2-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.5 9.5 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.7.7 1.1 1.6 1.1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z" /></symbol>
+      </defs>
+    </svg>
+
     <header class="hero">
-      <div class="wrap">
-        <div class="topline">
-          <h1><a href="./" id="home">Awesome Hacking Locations</a></h1>
-          <a class="repo" id="repo" href="#">GitHub</a>
+      <div class="wrap nav">
+        <a href="./" id="home" class="brand">
+          <span class="logo" aria-hidden="true">&gt;_</span>
+          <span>Awesome Hacking Locations</span>
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <button type="button" data-view="cities" data-jump aria-label="Cities"><svg class="i"><use href="#i-globe" /></svg><span>Cities</span></button>
+          <a id="add" aria-label="Add a spot" href="#" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#i-plus" /></svg><span>Add a spot</span></a>
+          <a id="repo" href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository"><svg class="i"><use href="#i-github" /></svg></a>
+        </nav>
+      </div>
+      <div class="wrap hero-body">
+        <div class="hero-copy">
+          <p class="eyebrow">A community guide to places to code</p>
+          <h1>Find a great place<br />to <em>hack</em> from.</h1>
+          <p class="lede">Cafés, libraries and hackerspaces recommended by the people who work there, with wifi and power details up front.</p>
         </div>
-        <p id="tagline" class="tagline"></p>
+        <dl class="stats" id="stats"></dl>
       </div>
     </header>
 
-    <div class="toolbar">
+    <div class="toolbar" id="toolbar">
       <form class="wrap controls" id="filters" role="search">
         <label class="search">
           <span class="sr-only">Search</span>
-          <input id="q" type="search" placeholder="Search spots, cities, countries…" autocomplete="off" />
+          <svg class="i"><use href="#i-search" /></svg>
+          <input id="q" type="search" placeholder="Search a city, country or spot" autocomplete="off" />
+          <kbd aria-hidden="true">/</kbd>
         </label>
+        <div class="toggles">
+          <label class="toggle"><input type="checkbox" id="wifi" /><span><svg class="i"><use href="#i-wifi" /></svg>Wifi</span></label>
+          <label class="toggle"><input type="checkbox" id="power" /><span><svg class="i"><use href="#i-power" /></svg>Power</span></label>
+        </div>
         <div class="pickers">
           <label>
             <span class="sr-only">Country</span>
@@ -35,28 +76,46 @@
             <select id="city"></select>
           </label>
         </div>
-        <div class="toggles">
-          <label class="toggle"><input type="checkbox" id="wifi" /><span>📶 Wifi</span></label>
-          <label class="toggle"><input type="checkbox" id="power" /><span>🔌 Power</span></label>
-          <button type="button" id="reset" class="reset" hidden>Clear</button>
-        </div>
       </form>
     </div>
 
-    <main class="wrap layout">
-      <nav class="sidebar" aria-label="Countries and cities" id="sidebar"></nav>
+    <main class="wrap layout" id="main">
+      <aside class="sidebar">
+        <h2 class="label">Browse by country</h2>
+        <nav aria-label="Countries and cities" id="sidebar"></nav>
+      </aside>
       <section class="results">
-        <p class="count" id="count" aria-live="polite"></p>
+        <div class="popular" id="popular"></div>
+        <div class="results-head">
+          <div>
+            <div class="crumbs" id="crumbs"></div>
+            <h2 id="heading"></h2>
+            <p class="count" id="count" aria-live="polite"></p>
+          </div>
+          <div class="head-actions">
+            <button type="button" id="reset" class="reset" hidden><svg class="i"><use href="#i-x" /></svg>Clear filters</button>
+            <div class="views" role="group" aria-label="View">
+              <button type="button" data-view="spots"><svg class="i"><use href="#i-grid" /></svg>Spots</button>
+              <button type="button" data-view="cities"><svg class="i"><use href="#i-globe" /></svg>Cities</button>
+            </div>
+          </div>
+        </div>
         <div id="list"></div>
       </section>
     </main>
 
-    <footer class="wrap footer">
-      <div id="sections" class="sections"></div>
-      <section class="contribute">
-        <h2>Contribute</h2>
-        <div id="contribute"></div>
-      </section>
+    <footer class="footer">
+      <div class="wrap">
+        <section class="cta">
+          <div>
+            <h2>Know a great spot?</h2>
+            <div id="contribute"></div>
+          </div>
+          <a class="button" id="cta" href="#" target="_blank" rel="noopener noreferrer">Add a spot<svg class="i"><use href="#i-arrow" /></svg></a>
+        </section>
+        <div id="sections" class="sections"></div>
+        <p class="fine" id="tagline"></p>
+      </div>
     </footer>
 
     <noscript><p class="wrap">This site needs JavaScript. The full list is also in the README on GitHub.</p></noscript>
